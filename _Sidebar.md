@@ -1,6 +1,7 @@
 - [Home](https://github.com/Smilo-platform/Wiki/wiki)
 - [Introduction](https://github.com/Smilo-platform/Wiki/wiki/Introduction)
 - [Requirements](https://github.com/Smilo-platform/Wiki/wiki/Requirements)
+   - [Hybrid](https://github.com/Smilo-platform/Wiki/wiki/Requirements#Hybrid)
    - [Transactions](https://github.com/Smilo-platform/Wiki/wiki/Requirements#Transactions)
    - [Normal Tx](https://github.com/Smilo-platform/Wiki/wiki/Requirements#)
    - [Swift Tx](https://github.com/Smilo-platform/Wiki/wiki/Requirements#)
