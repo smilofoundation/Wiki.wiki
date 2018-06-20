@@ -2,7 +2,7 @@ Welcome to the Smilo Platform wiki!
 
 # Table of Contents
 * [Home](https://github.com/Smilo-platform/Wiki/wiki/Home)
-  * [Contribution guidelines](#Contribution guidelines)
+  * [Contribution guidelines](https://github.com/Smilo-platform/Wiki/wiki/Home#Contribution-guidelines)
 * [Introduction](https://github.com/Smilo-platform/Wiki/wiki/Introduction)
 
 # Contribution guidelines
