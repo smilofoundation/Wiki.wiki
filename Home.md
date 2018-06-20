@@ -1,5 +1,10 @@
 Welcome to the Smilo Platform wiki!
 
+# Table of Contents
+* [Home](https://github.com/Smilo-platform/Wiki/wiki/Home)
+  * [Contribution guidelines](#Contribution guidelines)
+* [Introduction](https://github.com/Smilo-platform/Wiki/wiki/Introduction)
+
 # Contribution guidelines
 ## Introduction
 For an introduction to GitHub wikis, see [here](https://help.github.com/articles/about-github-wikis/).
