@@ -2,8 +2,10 @@ Welcome to the Smilo Platform wiki!
 
 # Table of Contents
 * [Home](https://github.com/Smilo-platform/Wiki/wiki/Home)
-  * [Contribution guidelines](https://github.com/Smilo-platform/Wiki/wiki/Home#Contribution-guidelines)
-* [Introduction](https://github.com/Smilo-platform/Wiki/wiki/Introduction)
+  * [Page titles](https://github.com/Smilo-platform/Wiki/wiki/Home#Page-titles)
+  * [Wikipedia pillars](https://github.com/Smilo-platform/Wiki/wiki/Home#Wikipedia-pillars)
+  * [Translating](https://github.com/Smilo-platform/Wiki/wiki/Home#Translating)
+* [Smilo Platform Introduction](https://github.com/Smilo-platform/Wiki/wiki/Introduction)
 
 # Contribution guidelines
 ## Introduction
