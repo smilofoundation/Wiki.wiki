@@ -1,7 +1,7 @@
 - [Home]()
 - [Introduction]()
 - [Requirements]()
-- [Transactions]()
+   - [Transactions]()
    - [Normal Tx]()
    - [Swift Tx]()
    - [Private Tx]()
