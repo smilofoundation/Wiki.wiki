@@ -1,11 +1,8 @@
 # Introduction
 
-Ethereum was initially proposed in 2013 in a [white paper](https://github.com/ethereum/wiki/wiki/White-Paper) by Vitalik Buterin, a
-cryptocurrency researcher and programmer. In the white paper, Vitalik Buterin described
-Ethereum as a public, open-source, blockchain-based computing platform featuring smart
-contract functionality. Since the release of Ethereum in 2015, several other projects have
-emerged which can also host smart contracts and decentralised applications, but these
-platforms are unable to host anonymous and public smart contracts.
+Ethereum was initially proposed in 2013 in a [white paper](https://github.com/ethereum/wiki/wiki/White-Paper) by Vitalik Buterin, a cryptocurrency researcher and programmer. 
+In the white paper, Vitalik Buterin described Ethereum as a public, open-source, blockchain-based computing platform featuring smart contract functionality. Since the release of Ethereum in 2015, several other projects have emerged which can also host smart contracts and decentralised applications, but these platforms are unable to host anonymous and public smart contracts.
+
 For mass adoption of blockchain technology, the Smilo team firmly believe that there must
 be a connection between a blockchain and its actual use cases. In order to ensure this
 connection, it is important to choose the best platform to connect with the use cases.
