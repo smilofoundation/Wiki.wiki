@@ -9,6 +9,8 @@ Welcome to the Smilo Platform wiki!
 
 # Contribution guidelines
 ## Introduction
+This is the community maintained wiki covering all sorts of information on the latest-generation peer-to-peer technology platform built by the Smilo Platform, Smilo Foundation and their community.
+
 For an introduction to GitHub wikis, see [here](https://help.github.com/articles/about-github-wikis/).
 
 Users signed in with GitHub can edit and add pages using a browser or locally. To view the wiki locally, open a terminal, run `git clone https://github.com/Smilo-Platform/Wiki.wiki.git` and then view the files from a file explorer.
