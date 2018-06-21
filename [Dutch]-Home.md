@@ -9,6 +9,8 @@ Welkom op de Smilo Platform wiki!
 
 # Contributie regels
 ## Introductie
+Dit is de community-onderhouden wiki die alle informatie bevat over de laatste generatie peer-to-peer-technologieplatform Smilo, gebouwd door het Smilo Platform, de Smilo Foundation en hun community.
+
 Voor een introductie in GitHub wikis, zie [hier](https://help.github.com/articles/about-github-wikis/).
 
 Ingelogde GitHub gebruikers kunnen bestanden bewerken en toevoegen via de browser of lokaal. Om de wiki lokaal te bekijken, ope een terminal en start `git clone https://github.com/Smilo-Platform/Wiki.wiki.git`. De bestanden zijn via een file explorer te bekijken.
