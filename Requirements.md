@@ -9,6 +9,11 @@ Smilo platform will contain the following hybrid features:
 For a more detailed description of these hybrid features: See the feature specific pages and/or paragraphs.
 
 # Transactions
+Smilo platform will give you the possibility to send different types of transactions. These transactions are not limited to sending and receiving cryptocurrency: You will also be able to send and receive specific information or data. Some examples of transactions may be:
+* Medical records
+* Personal identification
+* Submitted vote
+* Charity donations 
 
 
 ## Normal Tx
