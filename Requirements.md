@@ -33,7 +33,7 @@ These types of transactions have practical use cases, such as: Anonymous donatio
 
 
 ## Private Tx
-
+Private transactions are anonymous transactions where both the sender and receiver are unknown. The privacy protocol used by Smilo Platform is the zk-SNARKS protocol. The protocol makes it possible for each entity to verify the other that they have a specific set of information without having to reveal the information itself. The transactions are publicly registered, but the information about the transaction is private and not publicly visible. 
 
 # Messages
 
