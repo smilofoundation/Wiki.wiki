@@ -68,4 +68,4 @@ Each 16 seconds, a new block will be automatically generated and processed by us
 # Safety
 Safety is essential for Smilo platform to become a successful blockchain platform. Smilo platform uses a lattice-based cryptographic mechanism. At present, quantum computers are presumably unable to quickly solve the shortest vector problem and the closest vector problem, which are the foundation of the Smilo platform's cryptography. 
 
-Smilo platform uses the zk-SNARK protocol for the verification of its private transactions. More information regarding the zk-SNARK protocol within the Smilo platform can be found here.
+Smilo platform uses the zk-SNARK protocol for the verification of its private transactions. More information regarding the zk-SNARK protocol within the Smilo platform can be found [here](https://github.com/Smilo-platform/Wiki/wiki/Cryptography).
