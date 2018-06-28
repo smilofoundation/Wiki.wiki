@@ -48,10 +48,12 @@ Public smart contracts are visible through the blockchain explorer and hosted on
 Private smart contracts are only visible by the author and are hosten on the same full-node clients. 
 
 # Scalability
+Where other blockchain platforms struggle with a large amount of transactions, is Smilo platform theoretically able to handle 8,000 transactions per second. This can only be reached with 16 second block times. 
 
+This amount of transactions per second makes Smilo platform ready for the future, where we expect large amounts of transactions to occur. 
 
 # Speed
-
 Each 16 seconds, a new block will be automatically generated and processed by users who manage nodes through our full node client. The full node client will become available on this GitHub when it is ready.
 
 # Safety
+Safety is essential for Smilo platform to become a successful blockchain platform. Smilo platform uses a lattice-based cryptographic mechanism. At present, quantum computers are presumably unable to quickly solve the shortest vector problem and the closest vector problem, which are the foundation of the Smilo platform's cryptography. 
