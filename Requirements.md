@@ -29,13 +29,23 @@ For example: You withdraw one US Dollar paper bill from your local ATM and spend
 
 The example may technically be incorrect, but the idea is that one side of the transaction (the sender or receiver, not both) is anonymous/private. The transactions are registered in the blockchain, but not all information will be publicly available. 
 
+A swift transaction allows a user to convert a specified number of non-anonymous tokens (from some address) into the same number of tokens belonging to a specified Smilo address. The swift transaction itself consists of a cryptographic commitment to a new coin, which specifies the coin's value, owner address, and (unique) serial number. The commitment is based on the SHA-256 hash function, and hides both the coin's value and owner address.
+
+For a swift transaction, the commitment contained therein is constructed so that that anyone can verify that the committed token has the claimed value.
+
 These types of transactions have practical use cases, such as: Anonymous donations, voting for political parties or presidents, sending personal tax reports etc. 
 
 
 ## Private Tx
 Private transactions are anonymous transactions where both the sender and receiver are unknown. The privacy protocol used by Smilo Platform is the zk-SNARKS protocol. The protocol makes it possible for each entity to verify the other that they have a specific set of information without having to reveal the information itself. 
 
-The transactions are publicly registered, but the information about the transaction is private and not publicly visible. 
+A private transaction allows a user to make a private transaction, by consuming some number of coins (owned by this user) in order to produce new coins. Roughly, a private transaction, for (up to) two input coins and (up to) two output coins, involves proving, in zero knowledge, that:
+* the user owns the two input coins;
+* each one of the input coins appears in some previous swift transaction or as the output coin of some previous private transaction; and
+* the total value of the input coins equals the total value of the output coins.
+The private transaction consumes the input coins by revealing their serial numbers, but does not reveal any other information such as the values of the input or output coins, or the addresses of their owners. Optionally, the private transaction can also output some (non-anonymous) tokens. This last feature can be used to transfer tokens back into (non-anonymous) tokens or to pay transaction fees.
+
+For a private transaction, anyone can verify that the zero-knowledge proof contained therein is valid (and that a few other simple invariants hold). For efficiency, however, Smilo does not use "any" zero-knowledge proof, but leverages zero-knowledge Succinct Non-interactive Arguments of Knowledge (zk-SNARK) systems, which are zero-knowledge proofs that are particularly short and easy to verify. Specifically, Smilo uses zk-SNARKs constructed by SCIPR Lab, which are described in BCTV14; such proofs are less than 300 bytes long and can be verified in only a few milliseconds.
 
 # Messages
 Contracts have the ability to send “messages” to other contracts. Messages are virtual objects that are never serialised and exist only in the Smilo execution environment. They can be conceived of as function calls.
@@ -57,3 +67,5 @@ Each 16 seconds, a new block will be automatically generated and processed by us
 
 # Safety
 Safety is essential for Smilo platform to become a successful blockchain platform. Smilo platform uses a lattice-based cryptographic mechanism. At present, quantum computers are presumably unable to quickly solve the shortest vector problem and the closest vector problem, which are the foundation of the Smilo platform's cryptography. 
+
+Smilo platform uses the zk-SNARK protocol for the verification of its private transactions. More information regarding the zk-SNARK protocol within the Smilo platform can be found here.
