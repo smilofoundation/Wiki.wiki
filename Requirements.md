@@ -38,15 +38,20 @@ Private transactions are anonymous transactions where both the sender and receiv
 The transactions are publicly registered, but the information about the transaction is private and not publicly visible. 
 
 # Messages
-
+Contracts have the ability to send “messages” to other contracts. Messages are virtual objects that are never serialised and exist only in the Smilo execution environment. They can be conceived of as function calls.
 
 # Smart Contracts
+One of the best features which will be implemented into the Smilo platform are hybrid smart contracts. Hybrid smart contracts are smart contracts which can be configured to be public or private. 
 
+Public smart contracts are visible through the blockchain explorer and hosted on full-node clients.
+
+Private smart contracts are only visible by the author and are hosten on the same full-node clients. 
 
 # Scalability
 
 
 # Speed
+
 Each 16 seconds, a new block will be automatically generated and processed by users who manage nodes through our full node client. The full node client will become available on this GitHub when it is ready.
 
 # Safety
