@@ -1,6 +1,6 @@
 The Smilo platform will contain 2 types of tokens, each with its own unique characteristics: Smilo (XSM) and SmiloPay (XSP). 
 
-# Smilo
+# Smilo (XSM)
 The Smilo token will be created within the Smilodon block, the genesis block of the Smilo blockchain, where  200 million Smilo tokens will be created. Holding Smilo tokens has several benefits to it. Smilo token holders will have the following rights:
 * Voting for (consensus) nodes
 * Parameter changes
@@ -21,4 +21,4 @@ For executing smart contract code, an additional FEE will be charged and collect
 
 
 
-# SmiloPay
+# SmiloPay (XSP)
