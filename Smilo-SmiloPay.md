@@ -14,7 +14,7 @@ Each block generates 20 SmiloPay, which will be distributed amongst Smilo Holder
 Since there is only 200 Million SmiloPay the amount of SmiloPay per block will slowly decrease.
 While the block reward is decreasing, the transactions in each block will increase.
 
-![Block Reward](https://imgur.com/IAjrVEj)
+![Block Reward](https://i.imgur.com/IAjrVEj.png)
 
 TX FEE is based on normal transactions and are collected and distributed over Smilo holders.
 For executing smart contract code, an additional FEE will be charged and collected bij the node that generated the block.
