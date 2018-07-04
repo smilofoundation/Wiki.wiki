@@ -3,12 +3,17 @@ The Smilo platform uses Merkle Trees so transactions can be signed without havin
 
 When you set up your Smilo wallet for the first time, a private key will be generated which will set up the corresponding Merkle Tree. 
 
-The Merkle Tree consists of several branches and several layers , where each branch contains a private key. A certain combination of all this data in these branches will make it possible to it trace back to the corresponding public key or public address.
+The Merkle Tree consists of several branches and several layers , where each branch contains a private key. A certain combination of all this data in these branches will make it possible to it trace back to the corresponding public key or public address. The Merkle Tree itself will be private, so uninvited guests can't trace the Merkle Tree back to the private and/or public key. 
 
 
 ![Merkle Tree Example](https://i.imgur.com/J3Tlixy.jpg)
 
 
+In the image above, you can see a simple visualization of the Merkle Tree. Each transaction executed by the user will be signed with a different combination within the Merkle Tree. Let's take the image above as an example:
+
+This Merkle Tree has 4 different combinations: 012, 013, 045 and 046. The user's first transaction will use combination 012, the second one 013, the third 045 and the fourth 046. When bad actors try to steal your keys, having different kinds of combinations makes it harder for them to crack the code. 
+
+Smilo platform will have 14 layer Merkle Trees and supports up to 18 layers. Which will result in large number of combinations. Smilo uses this technique for their wallets so they become quantum proof. 
 
 
 
