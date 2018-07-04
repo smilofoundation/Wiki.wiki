@@ -50,6 +50,8 @@ For a private transaction, anyone can verify that the zero-knowledge proof conta
 # Messages
 Contracts have the ability to send “messages” to other contracts. Messages are virtual objects that are never serialised and exist only in the Smilo execution environment. They can be conceived of as function calls.
 
+In other words, these messages are not your typical WhatsApp conversation. These messages are included in transactions on the blockchain and contain variables and/or data, which will trigger a certain action or execution within a smart contract. 
+
 # Smart Contracts
 One of the best features which will be implemented into the Smilo platform are hybrid smart contracts. Hybrid smart contracts are smart contracts which can be configured to be public or private. 
 
