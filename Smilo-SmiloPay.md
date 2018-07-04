@@ -27,5 +27,5 @@ The SmiloPay (XSP) token is the medium to pay for all the service fees and the u
 
 The first 1 million blocks will have a block reward of 20 SmiloPay. The second 1 million blocks (1.000.001-2.000.000) will have a block reward of 18 SmiloPay and so on. After block 20.000.000, all 200 million SmiloPay has been distributed. From that moment on, nodes will be able to raise the transaction fee and the block reward for the nodes will consist of transaction fees only. However, if certain nodes ask for transactions fees which are too high in the eyes of the community, then they can vote to dismiss the node from the network. This mechanism will create a healthy and fair competition between nodes in the network. 
 
-From block 1-20.000.000, the generated SmiloPay per block will be distributed over all the Smilo (XSM) token holders. Full nodes clients will earn additional SmiloPay for executing smart contracts, registering new tokens and other similar executions which creates the incentive to run a full node client. 
+The generated SmiloPay per block will be distributed over all the Smilo (XSM) token holders. Full nodes clients will earn additional SmiloPay for executing smart contracts, registering new tokens and other similar executions which creates the incentive to run a full node client. 
 
