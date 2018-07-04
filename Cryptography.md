@@ -1,11 +1,11 @@
 # Merkle Tree
 The Smilo platform uses Merkle Trees so transactions can be signed without having to access your private key. 
 
-When you setup your Smilo wallet for the first time, a private key will be generated which will make it possible to 
+When you set up your Smilo wallet for the first time, a private key will be generated which will set up the corresponding Merkle Tree. 
 
 The Merkle Tree consists of several branches and several layers , where each branch contains a private key. A certain combination of all this data in these branches will make it possible to it trace back to the corresponding public key or public address.
 
- 
+![Merkle Tree Example](https://imgur.com/J3Tlixy)
 
 
 
