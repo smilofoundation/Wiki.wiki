@@ -5,7 +5,10 @@ When you set up your Smilo wallet for the first time, a private key will be gene
 
 The Merkle Tree consists of several branches and several layers , where each branch contains a private key. A certain combination of all this data in these branches will make it possible to it trace back to the corresponding public key or public address.
 
+
 ![Merkle Tree Example](https://i.imgur.com/J3Tlixy.jpg)
+
+
 
 
 
