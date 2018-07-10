@@ -55,8 +55,8 @@ And for structure we need rules.
 * A node unique ID is there public address.
 * A Full-node must contain 10.000 Smilo to show he's had a reason to secure the network (and prevent Sibling attacks)
 * A block/transaction will be validated by a network first
-* * If a node send false blocks it will be blacklisted and disconnected from a network. < 66% consensus
-* * If a network sends a false block it will be blacklisted and disconnected from the network. < 66% consensus
+  * If a node send false blocks it will be blacklisted and disconnected from a network. < 66% consensus
+  * If a network sends a false block it will be blacklisted and disconnected from the network. < 66% consensus
 
 **Smilo nodes (Actors)**
 Every Smilo node has 3 virtual "network adapters".
