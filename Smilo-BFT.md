@@ -35,7 +35,7 @@ m = 0 → no traitors, each lieutenant is loyal
 
 m > 0 → each lieutenants final choice comes from the majority of all lieutenants choices
 
-![](https://smilo-platform.atlassian.net/wiki/download/thumbnails/190316545/image2018-6-8_13-57-37.png?version=1&modificationDate=1528459059557&cacheVersion=1&api=v2&width=631&height=400)
+![](https://api.media.atlassian.com/file/f301b199-ecfb-4443-8dd5-84dbc73856af/image?mode=full-fit&client=9ee9e671-4330-4052-9120-bb7b4b55fbf6&token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiI5ZWU5ZTY3MS00MzMwLTQwNTItOTEyMC1iYjdiNGI1NWZiZjYiLCJhY2Nlc3MiOnsidXJuOmZpbGVzdG9yZTpmaWxlOmYzMDFiMTk5LWVjZmItNDQ0My04ZGQ1LTg0ZGJjNzM4NTZhZiI6WyJyZWFkIl19LCJleHAiOjE1MzEyMzkyMDgsIm5iZiI6MTUzMTIzNTg0OH0.tWEt1oroLbBrNX8rIU-BeWQK9bd_qkc9vODQkSlPBXo)
 
 ### Smilo Byzantine Fault Tolerance with SPoRT (Smilo's Proof of Resources and Time)
 Smilo Platform faces the same challenges, and more. Since we are an open platform (permissionless) every Smilo Holder can be a lieutenant or commander.
