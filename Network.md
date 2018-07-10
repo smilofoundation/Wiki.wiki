@@ -16,7 +16,7 @@ We also broadcast transactions, messages and blocks to clients, when received fr
 * Received Transactions, Messages from adapter3 are, after verification, broadcasted to adapter1 & adapter2
 
 
-**What do we store in the peers-list?**
+### **What do we store in the peers-list?**
 
 We only store full nodes in the peers.list:
 
@@ -26,10 +26,10 @@ We only store full nodes in the peers.list:
 
 **version:** Smilo protocol version 
 
-**blacklisted:**false/true (default false) 
+**blacklisted:** false/true (default false) 
 
 
-**What do we store after connecting? (STORE IN ARRAY?!)**
+### **What do we store after connecting? (STORE IN ARRAY?!)**
 
 **network_adapter:** adapter1/adapter2 
 
