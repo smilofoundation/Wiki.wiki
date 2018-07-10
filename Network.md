@@ -6,7 +6,9 @@ For visualisation, lets say that a full-node has 3 network adapters: adapter1, a
 
 ![](https://i.imgur.com/G26jx78.jpg)
 
-Full-nodes are connected to 2 node-networks (adapter1 and adapter2), clients are connected to adapter3 (each full-node has an adapter3 for clients). There is no need to track clients on adapter3, we only receive Transactions and Messages from clients, NO BLOCKS.
+Full-nodes are connected to 2 node-networks (adapter1 and adapter2), clients are connected to adapter3 (each full-node has an adapter3 for clients). 
+
+There is no need to track clients on adapter3, we only receive Transactions and Messages from clients, NO BLOCKS.
 We also broadcast transactions, messages and blocks to clients, when received from adapter1 or adapter2 and verified.
 
 * Received Blocks, Transactions, Messages from adapter1 are, after verification, broadcasted to adapter2 & adapter3
