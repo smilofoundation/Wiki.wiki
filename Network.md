@@ -20,17 +20,17 @@ We also broadcast transactions, messages and blocks to clients, when received fr
 
 We only store full nodes in the peers.list:
 
-**node_id:** public key that signs blocks
-**node_ip:** ip-address to connect to
-**version:** Smilo protocol version
+**node_id:** public key that signs blocks 
+**node_ip:** ip-address to connect to 
+**version:** Smilo protocol version 
 **blacklisted:**false/true (default false) 
 
 **What do we store after connecting? (STORE IN ARRAY?!)**
 
-**network_adapter:** adapter1/adapter2
-**node_id:** public key that signs blocks
-**node_ip:** ip-address to connect to
-**version:** Smilo protocol version
+**network_adapter:** adapter1/adapter2 
+**node_id:** public key that signs blocks 
+**node_ip:** ip-address to connect to 
+**version:** Smilo protocol version 
 **node_network:** if new > timestamp of network create date + first 5 chars of public key
 
 
