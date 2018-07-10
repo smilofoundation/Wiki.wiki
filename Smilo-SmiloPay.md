@@ -13,7 +13,7 @@ The more Smilo tokens you hold, the more voting rights and SmiloPay dividend you
 * Price of service fees
 
 Each block generates 20 SmiloPay, which will be distributed amongst Smilo Holders.
-Since there is only 200 Million SmiloPay the amount of SmiloPay per block will slowly decrease.
+Since there is only 200 Million SmiloPay, the amount of SmiloPay per block will slowly decrease.
 While the block reward is decreasing, the transactions in each block will increase.
 
 ![Block Reward](https://i.imgur.com/IAjrVEj.png)
