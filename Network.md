@@ -29,7 +29,7 @@ We only store full nodes in the peers.list:
 **blacklisted:** false/true (default false) 
 
 
-### **What do we store after connecting? (STORE IN ARRAY?!)**
+### **What do we store after connecting? **
 
 **network_adapter:** adapter1/adapter2 
 
