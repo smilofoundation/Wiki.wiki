@@ -16,7 +16,7 @@ We also broadcast transactions, messages and blocks to clients, when received fr
 * Received Transactions, Messages from adapter3 are, after verification, broadcasted to adapter1 & adapter2
 
 
-What do we store in peers-list?
+**What do we store in the peers-list?**
 
 We only store full nodes in the peers.list:
 node_id: public key that signs blocks
@@ -24,7 +24,7 @@ node_ip: ip-address to connect to
 version: Smilo protocol version
 blacklisted: false/true (default false, duh...) 
 
-What do we store after connecting? (STORE IN ARRAY?!)
+**What do we store after connecting? (STORE IN ARRAY?!)**
 
 network_adapter: adapter1/adapter2
 node_id: public key that signs blocks
