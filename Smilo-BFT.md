@@ -63,7 +63,7 @@ Every Smilo node has 3 virtual "network adapters".
 Adapter 1 and 2 is used for building a p2p network with full-nodes.
 Adapter 3 is for client connections and does not support all functionalities from adapter 1 & 2.
 
-![](https://smilo-platform.atlassian.net/wiki/download/thumbnails/190316545/image2018-6-8_15-0-54.png?version=1&modificationDate=1528462856552&cacheVersion=1&api=v2&width=596&height=250)
+![](https://api.media.atlassian.com/file/06c59daf-3c7b-4f96-90ac-05180d387208/image?mode=full-fit&client=9ee9e671-4330-4052-9120-bb7b4b55fbf6&token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiI5ZWU5ZTY3MS00MzMwLTQwNTItOTEyMC1iYjdiNGI1NWZiZjYiLCJhY2Nlc3MiOnsidXJuOmZpbGVzdG9yZTpmaWxlOjA2YzU5ZGFmLTNjN2ItNGY5Ni05MGFjLTA1MTgwZDM4NzIwOCI6WyJyZWFkIl19LCJleHAiOjE1MzEyMzkyNDgsIm5iZiI6MTUzMTIzNTg4OH0.GaI9rTuJFTdMLhgosSj1KYdD-lUNadi_Ojg2W7yZj_k)
 
 The Smilo node adapters are connected to 2 different node networks, each containing up to 20 unique nodes.
 Making the total node connections: 19 + 19 = 38 unique nodes.
@@ -71,9 +71,9 @@ Making the total node connections: 19 + 19 = 38 unique nodes.
 Since these 19 nodes in the network are not allowed to connect to a second network containing > 1 node that is in the first network, each node is connected to 19 other unique nodes.
 Creating a network of 19 * 19 + 20 = 381 nodes within a couple of networks. Since more Full-nodes connect, the more networks are spawned to secure the blockchain.
 
-![](https://smilo-platform.atlassian.net/wiki/download/thumbnails/190316545/image2018-6-8_14-58-5.png?version=1&modificationDate=1528462687559&cacheVersion=1&api=v2&width=450&height=250)
+![](https://api.media.atlassian.com/file/df862bcd-8261-4402-b79c-f6cd96c0de1c/image?mode=full-fit&client=9ee9e671-4330-4052-9120-bb7b4b55fbf6&token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiI5ZWU5ZTY3MS00MzMwLTQwNTItOTEyMC1iYjdiNGI1NWZiZjYiLCJhY2Nlc3MiOnsidXJuOmZpbGVzdG9yZTpmaWxlOmRmODYyYmNkLTgyNjEtNDQwMi1iNzljLWY2Y2Q5NmMwZGUxYyI6WyJyZWFkIl19LCJleHAiOjE1MzEyMzkyOTIsIm5iZiI6MTUzMTIzNTkzMn0.Lqlf36Aj_OjErOb1uPb4wkkm21h3cTeCjBx5MtPIr-k)
 
-![](https://smilo-platform.atlassian.net/wiki/download/thumbnails/190316545/image2018-6-8_14-54-16.png?version=1&modificationDate=1528462458853&cacheVersion=1&api=v2&width=269&height=250)
+![](https://api.media.atlassian.com/file/cc0d731a-333c-4afb-9b1b-8f2aaa4f83fc/image?mode=full-fit&client=9ee9e671-4330-4052-9120-bb7b4b55fbf6&token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiI5ZWU5ZTY3MS00MzMwLTQwNTItOTEyMC1iYjdiNGI1NWZiZjYiLCJhY2Nlc3MiOnsidXJuOmZpbGVzdG9yZTpmaWxlOmNjMGQ3MzFhLTMzM2MtNGFmYi05YjFiLThmMmFhYTRmODNmYyI6WyJyZWFkIl19LCJleHAiOjE1MzEyMzkzMDUsIm5iZiI6MTUzMTIzNTk0NX0.pYpyNPt-tAOz4E8SwOutyxHt0DTdZKtOtYGoibEWgas)
 
 ### Business Rules
 * Testnet/Mainnet exist of multiple networks of nodes
@@ -87,7 +87,7 @@ Creating a network of 19 * 19 + 20 = 381 nodes within a couple of networks. Sinc
 * If a node send false blocks it will be blacklisted and disconnected from a network. < 66% consensus
 * If a network sends a false block it will be blacklisted and disconnected from the network. < 66% consensus
 
-![](https://smilo-platform.atlassian.net/wiki/download/thumbnails/190316545/image2018-6-5_10-15-2.png?version=1&modificationDate=1528186504601&cacheVersion=1&api=v2&width=423&height=400)
+![](https://api.media.atlassian.com/file/ead93f1d-c25a-4082-9313-4d90f8791eab/image?mode=full-fit&client=9ee9e671-4330-4052-9120-bb7b4b55fbf6&token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiI5ZWU5ZTY3MS00MzMwLTQwNTItOTEyMC1iYjdiNGI1NWZiZjYiLCJhY2Nlc3MiOnsidXJuOmZpbGVzdG9yZTpmaWxlOmVhZDkzZjFkLWMyNWEtNDA4Mi05MzEzLTRkOTBmODc5MWVhYiI6WyJyZWFkIl19LCJleHAiOjE1MzEyMzkzMjEsIm5iZiI6MTUzMTIzNTk2MX0.lHCZzESQVRhKQ6xZfYaYqXQn2LfUpDP_4fUv4CaXmlo)
 
 ## Use case
 6 nodes are connected through 4 networks.
