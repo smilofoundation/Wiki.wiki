@@ -22,7 +22,7 @@ We only store full nodes in the peers.list:
 node_id: public key that signs blocks
 node_ip: ip-address to connect to
 version: Smilo protocol version
-blacklisted: false/true (default false, duh...) 
+blacklisted: false/true (default false) 
 
 **What do we store after connecting? (STORE IN ARRAY?!)**
 
