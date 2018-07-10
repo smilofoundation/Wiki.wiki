@@ -140,17 +140,17 @@ Result:
 * If TX is in PendingDataPool, do nothing
 * Node A validate TX from B (network N2)
 * If TX is valid
-* * Place TX in PendingDataPool 
-* * Broadcast TX to all peers in network N4  (N4: D,F)
-* * No need to broadcast to N2, B already broadcasted to N2 (N2: A, B, C)
+  * Place TX in PendingDataPool 
+  * Broadcast TX to all peers in network N4  (N4: D,F)
+  * No need to broadcast to N2, B already broadcasted to N2 (N2: A, B, C)
 * if TX is invalid, nothing happens. (TX is dropped preventing further spread and DDos-attacks.)
 * Transaction might reach node again through second network, or in a block.
-* * B broadcast to N2 and N1
-* * A validates TX as invalid (N2)
-* * D validates TX as valid (N1)
-* * D broadcast TX over second network (N4)
-* * A is in N4 and will receive TX from D.
-* * (This will only happen if TX is probably valid)
+  * B broadcast to N2 and N1
+  * A validates TX as invalid (N2)
+  * D validates TX as valid (N1)
+  * D broadcast TX over second network (N4)
+  * A is in N4 and will receive TX from D.
+  * (This will only happen if TX is probably valid)
 
 **Notes**
 Processing transactions are no security problem. This only turns TX into status pending.
@@ -173,33 +173,33 @@ Block101: contains TX-1000, pendingDataPool contains TX-1000, but is still inval
 
 **Node A (N2) has won the PoET (Started by N1) and can generate the next block**
 * The Block is generated, signed and broadcasted to all peers in the first network  (N2: B, C)
-* * COMMIT BLOCK <HASH>
-* * B and C verify Block and broadcast result to network 2 (N2).
-* * * A broadcasted the Block, only node approved/generated Blocks are broadcasted.
-* * * B broadcasts result to A,C
-* * * * APPROVE BLOCK <HASH>
-* * * * REJECT BLOCK <HASH> <ERROR_CODE>
-* * * C broadcasts result to A,B
-* * * All nodes received the results from all nodes in network N2 (or at least 2/3 of the results, if all results are valid)
-* * * * result: ≥ 2/3 valid
-* * * * * Block is valid in first network
-* * * * * Broadcast to second network
-* * * * * * if second network is valid
-* * * * * * * Block is approved
-* * * * * * if second network is invalid, verify block again
-* * * * * * * if valid, disconnect and blacklist from nodes that reject blocks (You or them are an Attacker, damaged or defect!) The nodes in the second network that approved will also blacklist the rejecting nodes. Result in a split: A new network with blacklisted nodes. Bad/defect actors will generate a fork.
-* * * * result: < 2/3 valid
-* * * * * node A broadcasted invalid block
-* * * * * * Blacklist node
-* * * * * * Disconnect node from network?
-* * * * Network start new PoET challenge
+  * COMMIT BLOCK <HASH>
+  * B and C verify Block and broadcast result to network 2 (N2).
+    * A broadcasted the Block, only node approved/generated Blocks are broadcasted.
+    * B broadcasts result to A,C
+      * APPROVE BLOCK <HASH>
+      * REJECT BLOCK <HASH> <ERROR_CODE>
+    * C broadcasts result to A,B
+    * All nodes received the results from all nodes in network N2 (or at least 2/3 of the results, if all results are valid)
+      * result: ≥ 2/3 valid
+        * Block is valid in first network
+        * Broadcast to second network
+          * if second network is valid
+            * Block is approved
+          * if second network is invalid, verify block again
+            * if valid, disconnect and blacklist from nodes that reject blocks (You or them are an Attacker, damaged or defect!) The nodes in the second network that approved will also blacklist the rejecting nodes. Result in a split: A new network with blacklisted nodes. Bad/defect actors will generate a fork.
+      * result: < 2/3 valid
+        * node A broadcasted invalid block
+          * Blacklist node
+          * Disconnect node from network?
+      * Network start new PoET challenge
 
 A block can be invalid if:
 
 * A node tampered with the block, this results in invalid hash and/or signature
 * There are invalid transactions in the block, the block generating node is corrupt
 * A node can blacklist an other node.
-* * When the hash and signature is correct but 1 or more transactions are not valid. <= hmm.. if it looks, talks and walks like an Attacker, then it probably is an attacker.
+  * When the hash and signature is correct but 1 or more transactions are not valid. <= hmm.. if it looks, talks and walks like an Attacker, then it probably is an attacker.
 * If the hash or signature is not valid, REJECT Block, some node in between might have tempered it.
 * If all is valid: APPROVE BLOCK
 
