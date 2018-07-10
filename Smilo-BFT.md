@@ -132,8 +132,8 @@ Result:
 **Node A receive a TX through RPC from a client.**
 * Node A validate TX
 * If TX is valid
-* * Put TX in PendingDataPool
-* * Broadcast TX to all peers in both networks  (N2, N4)
+  * Put TX in PendingDataPool
+  * Broadcast TX to all peers in both networks  (N2, N4)
 * if TX is invalid, nothing happens. (TX is dropped and an error is returned to RPC client.)
 
 **Node A receive a TX through P2P from node B**
