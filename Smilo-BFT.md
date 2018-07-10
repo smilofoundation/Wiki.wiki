@@ -32,6 +32,7 @@ Therefore the actors can reach a consensus when ≥ 2/3 is honest. If ≥ 1/3 of
 ![](https://cdn-images-1.medium.com/max/800/1*mu-EwIKB7XBa1iqUl89sKg.png)
 
 m = 0 → no traitors, each lieutenant is loyal
+
 m > 0 → each lieutenants final choice comes from the majority of all lieutenants choices
 
 ![](https://smilo-platform.atlassian.net/wiki/download/thumbnails/190316545/image2018-6-8_13-57-37.png?version=1&modificationDate=1528459059557&cacheVersion=1&api=v2&width=631&height=400)
