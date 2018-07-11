@@ -44,6 +44,7 @@ We only store full nodes in the peers.list:
 
 
 # Network of networks
-
+When the Smilo Core client becomes a full node, it will connect to a network of networks.
+The client connects to two node networks, consisting of 20 unique nodes. Since your own client is one of those 20, there will be 38 ((20-1)*2) unique nodes connected to each node. This is the same for every node, which will result in a network of networks. This is an important feature for Smilo's protocol: Smilo Proof of Resource Time (SPoRT). Where the network that generated the last block broadcasts a challenge to their surrounding network, which will determine the next speaker (which generates the next block). More information about SPoRT can be found on the [SPoRT page](https://github.com/Smilo-platform/Wiki/wiki/SPoRT)
 
 # Blacklist
