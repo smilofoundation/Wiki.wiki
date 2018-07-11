@@ -63,6 +63,8 @@ The following rules are implemented to create structure in the network:
 
 This is an important feature for Smilo's protocol: Smilo Byzantine Fault Tolerance with Smilo Proof of Resource Time (SPoRT). Where the network that generated the last block broadcasts a challenge to their surrounding network, which will determine the next speaker (which generates the next block). More information about SPoRT can be found on the [SPoRT page](https://github.com/Smilo-platform/Wiki/wiki/SPoRT)
 
+![](https://api.media.atlassian.com/file/cc0d731a-333c-4afb-9b1b-8f2aaa4f83fc/image?mode=full-fit&client=9ee9e671-4330-4052-9120-bb7b4b55fbf6&token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiI5ZWU5ZTY3MS00MzMwLTQwNTItOTEyMC1iYjdiNGI1NWZiZjYiLCJhY2Nlc3MiOnsidXJuOmZpbGVzdG9yZTpmaWxlOmNjMGQ3MzFhLTMzM2MtNGFmYi05YjFiLThmMmFhYTRmODNmYyI6WyJyZWFkIl19LCJleHAiOjE1MzEzMTYxNDcsIm5iZiI6MTUzMTMxMjc4N30.rgPMmOMeEFKQlG5BIIwQ620OHvnhsecairTRGckpOTs)
+
 # Blacklist
 Within the network there will be a blacklist feature. There are three requirements for a node and/or network to be blacklisten from the network:
 * The hash is valid
