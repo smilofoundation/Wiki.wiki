@@ -48,6 +48,19 @@ When the Smilo Core client becomes a full node, it will connect to a network of 
 
 The client connects to two node networks, consisting of 20 unique nodes. Since your own client is one of those 20, there will be 38 ((20-1)*2) unique nodes connected to each node. This is the same for every node, which will result in a network of networks. 
 
+The following rules are implemented to create structure in the network:
+* Smilo network exist of multiple networks of nodes
+* All nodes are untrusted
+* All networks are untrusted
+* All nodes are connected to 2 networks
+* 2 Nodes are NOT connected to the same 2 networks
+* A network contains 2 till 20 nodes
+* A node unique ID is there public address.
+* A Full-node must contain 10.000 Smilo to show he's had a reason to secure the network (and prevent Sibling attacks)
+* A block/transaction will be validated by a network first
+  * If a node send false blocks it will be blacklisted and disconnected from a network. < 66% consensus
+  * If a network sends a false block it will be blacklisted and disconnected from the network. < 66% consensus
+
 This is an important feature for Smilo's protocol: Smilo Byzantine Fault Tolerance with Smilo Proof of Resource Time (SPoRT). Where the network that generated the last block broadcasts a challenge to their surrounding network, which will determine the next speaker (which generates the next block). More information about SPoRT can be found on the [SPoRT page](https://github.com/Smilo-platform/Wiki/wiki/SPoRT)
 
 # Blacklist
