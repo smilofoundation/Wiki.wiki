@@ -51,3 +51,4 @@ The client connects to two node networks, consisting of 20 unique nodes. Since y
 This is an important feature for Smilo's protocol: Smilo Proof of Resource Time (SPoRT). Where the network that generated the last block broadcasts a challenge to their surrounding network, which will determine the next speaker (which generates the next block). More information about SPoRT can be found on the [SPoRT page](https://github.com/Smilo-platform/Wiki/wiki/SPoRT)
 
 # Blacklist
+
