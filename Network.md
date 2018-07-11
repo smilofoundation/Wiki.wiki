@@ -48,7 +48,25 @@ When the Smilo Core client becomes a full node, it will connect to a network of 
 
 The client connects to two node networks, consisting of 20 unique nodes. Since your own client is one of those 20, there will be 38 ((20-1)*2) unique nodes connected to each node. This is the same for every node, which will result in a network of networks. 
 
-This is an important feature for Smilo's protocol: Smilo Proof of Resource Time (SPoRT). Where the network that generated the last block broadcasts a challenge to their surrounding network, which will determine the next speaker (which generates the next block). More information about SPoRT can be found on the [SPoRT page](https://github.com/Smilo-platform/Wiki/wiki/SPoRT)
+This is an important feature for Smilo's protocol: Smilo Byzantine Fault Tolerance with Smilo Proof of Resource Time (SPoRT). Where the network that generated the last block broadcasts a challenge to their surrounding network, which will determine the next speaker (which generates the next block). More information about SPoRT can be found on the [SPoRT page](https://github.com/Smilo-platform/Wiki/wiki/SPoRT)
 
 # Blacklist
+Within the network there will be a blacklist feature. There are three requirements for a node and/or network to be blacklisten from the network:
+* The hash is valid
+* The signature is valid
+* One or more transactions are invalid (which will result in invalid blocks)
+If the hash or signature are invalid, then the block will never be broadcasted in the first place. 
+
+Blocks can become invalid if:
+* A node tampered with the block, this results in invalid hash and/or signature
+* There are invalid transactions in the block, the block generating code is corrupt
+* A node can blacklist another node
+
+A node will be blacklisted when:
+* A node sends false block(s) (blocks which contain invalid transactions) and will be disconnected from the network if there is less than 66% consensus. 
+
+A network will be blacklisted when:
+* A network verifies false block(s) (blocks which contain invalid transactions and will be disconnected from the network if there is less than 66% consensus. 
+
+All the nodes that approved the invalid block will be blacklisted and disconnected from the network. This will result in a split, where the blacklisted nodes will become a new network (also known as a fork). 
 
