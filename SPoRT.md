@@ -1,6 +1,6 @@
 # SPoRT
 
-SPoRT stands for Smilo Proof of Resource Time. The SPoRT challenge determines which node (speaker) will generate the upcoming block. After a certain block is generated, the SPoRT challenge will start over again to determine the next node (speaker) that will generate the upcoming block and so on. The last generated block network is responsible for selecting the next speaker. 
+SPoRT stands for **Smilo Proof of Resource Time**. The SPoRT challenge determines which node (speaker) will generate the upcoming block. After a certain block is generated, the SPoRT challenge will start over again to determine the next node (speaker) that will generate the upcoming block and so on. The last generated block network is responsible for selecting the next speaker. 
 
 In the following example we assume that the connected networks have reached full capacity of 20 nodes per network. 
 
@@ -13,8 +13,8 @@ The participating nodes will accept the challenge and work on their response. Af
 This will result in 38 correct responses. The network, which includes the current speaker, will determine who had the fastest response. The node with the fastest response will become the new speaker for the next upcoming block.
 
 The SPoRT challenge has 2 additional rules:
-* A network can not speak 2 times in a row
-* When a node is a speaker, it can not speak for the next 4 blocks
+* **A network can not speak 2 times in a row**
+* **When a node is a speaker, it can not speak for the next 4 blocks**
 
 
 
