@@ -30,4 +30,3 @@
    - [Smilo](https://github.com/Smilo-platform/Wiki/wiki/Smilo-SmiloPay#smilo)
    - [SmiloPay](https://github.com/Smilo-platform/Wiki/wiki/Smilo-SmiloPay#smilopay)
 - [SPoRT](https://github.com/Smilo-platform/Wiki/wiki/SPoRT)
-- [Conclusion](https://github.com/Smilo-platform/Wiki/wiki/Conclusion)
