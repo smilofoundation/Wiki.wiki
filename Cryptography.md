@@ -6,7 +6,7 @@ When you set up your Smilo wallet for the first time, a private key will be gene
 The Merkle Tree consists of several branches and several layers , where each branch contains a private key. A certain combination of all this data in these branches will make it possible to it trace back to the corresponding public key or public address. The Merkle Tree itself will be private, so uninvited guests can't trace the Merkle Tree back to the private and/or public key. 
 
 
-![Merkle Tree Example](https://i.imgur.com/J3Tlixy.jpg)
+![Merkle Tree Example](https://github.com/Smilo-platform/Wiki/blob/master/images/Merkle%20Tree%20(1).jpeg?raw=true)
 
 
 In the image above, you can see a simple visualization of the Merkle Tree. Each transaction executed by the user will be signed with a different combination within the Merkle Tree. Let's take the image above as an example:
@@ -39,4 +39,4 @@ The first step in turning our transaction validity function into a mathematical 
 
 Here is an example of what an arithmetic circuit looks like for computing the expression (a+b)*(b*c) :
 
-![](https://z.cash/images/arithmetic-circuit.png)
+![](https://github.com/Smilo-platform/Wiki/blob/master/images/zk-snarks.png?raw=true)
