@@ -3,7 +3,7 @@
 - [Requirements](https://github.com/Smilo-platform/Wiki/wiki/Requirements)
    - [Hybrid](https://github.com/Smilo-platform/Wiki/wiki/Requirements#Hybrid)
    - [Transactions](https://github.com/Smilo-platform/Wiki/wiki/Requirements#Transactions)
-   - [Normal Tx](https://github.com/Smilo-platform/Wiki/wiki/Requirements#)
+   - [Normal Tx](https://github.com/Smilo-platform/Wiki/wiki/Requirements#normal_tx)
    - [Swift Tx](https://github.com/Smilo-platform/Wiki/wiki/Requirements#)
    - [Private Tx](https://github.com/Smilo-platform/Wiki/wiki/Requirements#)
    - [Messages](https://github.com/Smilo-platform/Wiki/wiki/Requirements#)
