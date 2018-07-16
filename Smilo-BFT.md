@@ -93,7 +93,7 @@ Creating a network of 19 * 19 + 20 = 381 nodes within a couple of networks. Sinc
 6 nodes are connected through 4 networks.
 
 ### Network
-![](https://github.com/Smilo-platform/Wiki/blob/master/images/Nodes%20network%20selection%202.png?raw=true)
+![](https://camo.githubusercontent.com/a2f27b2ad1a561fb44f1da6c5d1e3acd5fd3f544/68747470733a2f2f692e696d6775722e636f6d2f544950717a744d2e706e67)
 
 ### Nodes
 ![](https://github.com/Smilo-platform/Wiki/blob/master/images/Node%20network%20selection.png?raw=true)
