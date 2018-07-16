@@ -17,8 +17,36 @@ Smilo platform will have 14 layer Merkle Trees and supports up to 18 layers. Whi
 
 
 
-# Lamport-Signature
+# Lamport Signature
+The Smilo Platform uses Lamport Signatures to sign transactions. Using a Lamport Signature a user can proof the transaction was send by him/her without being altered in any way.
 
+We will first explain how a Lamport Signature is constructed using a simple example. Next we will take a look at how Lamport Signatures are used in the Smilo Platform.
+
+Imagine you have a message you want to send to your friend. You cannot give the message in person because your friend lives far away. You decide to send a letter to your friend containing the message. This creates a problem however: someone could open the letter while underway to your friend and change its contents. Effectively using this method your friend will never be 100% certain the message was actually written, unaltered, by you!
+
+Using a Lamport Signature we can give your friend this guarantee. For this to work though you and your friend must communicate a set of numbers. These numbers can then be used to verify the signature.
+
+You only plan on sending very simple yes/no messages to your friend. Therefore you pick only two numbers: x1 and x2. These are your private numbers which for the time being you will keep private. Next you generate a second pair of numbers based on the private numbers. We call these x1' and x2'. To calculate these numbers you use a hashing function. Effectively with a hashing function it is impossible to go back from x1' to x1. x1' and x2' will be your public numbers. You give these to your friend so he can use these at a later time (this of course assumes you are in a position to share these public numbers in person at some point in the past).
+
+Let's say we want to send a simple 'yes' message to our friend.
+
+Based on if the message is a 'no' or 'yes' we send either the private number x1 or x2 along with our message. So in this case because we want to send 'yes' we also send the value of x2 to our friend. x2 in this case is your signature.
+
+Next your friend receives the 'yes' message and the value of x2 as signature. He can now get started on verifying the signature. First of your friend determines that a value of 'yes' would mean you should have send the second private number. Next he must determine if the value send is in fact the second private number. To determine this he also uses the hashing function previously described. If, after hashing, the value of x2 is the same as the second public number (x2') your friend can be certain the message was send by you in it's unaltered form.
+
+If someone intercepted the message along the way and changed its content from 'yes' to 'no' the value of x2 would no longer be valid. It would also be practically impossible to 'forge' a value for the first private number which is valid.
+
+After using the value x1 and x2 to create a signature these values may never be used again! A Lamport Signature can only be used to create one-time-signatures only. 
+
+The above process is in essence how the Smilo Platform uses Lamport Signatures. However because transactions are not simply 'yes' or 'no' messages the process is a little bit more advanced.
+
+Because a Lamport private key should only be used once we need a way to easily generate many private keys while still attaching them to a single public key (otherwise your wallet address would change after each transaction). To easily generate many private keys we use a Merkle Signature Scheme. This is closely linked to the Merkle Tree described in the previous chapter.
+
+Next when signing a transaction we first hash the entire transaction using SHA256. Next we take the first 100 bits of this hash. We will use these 100 bits to build the Lamport Signature. Because we use 100 bits we should have generated 200 private keys (because each bit can be either 0 or 1 and we have 100 of these bits). We follow the same process as described above (e.g. if the bit is 0 we take the first value of a private key pair, otherwise the second). 
+
+We concatenate all these private keys together in one large string. This is our signature. However, we are not done yet. Now we must prove the 100 private keys are derived from the Merkle Tree we used to generate the private keys. To do this wel also add an authentication path to the signature.
+
+The authentication path allows someone who wants to verify the signature to recreate a small part of the sender's Merkle Tree. The goal is to reconstruct a single path in the Merkle Tree from bottom (leaf) to top (root). At the root of the Merkle Tree we will find the address of the sender. Effectively if the reconstructed path's root element matches the sender address we can be certain the signature was created by the actual sender.
 
 # ZK-snarks
 zk-SNARKs is introduced by Zcash in the zcash protocol as a zero-knowledge cryptography.
