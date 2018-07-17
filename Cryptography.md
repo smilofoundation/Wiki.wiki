@@ -44,7 +44,7 @@ Because a Lamport private key should only be used once we need a way to easily g
 
 Next when signing a transaction we first hash the entire transaction using SHA256. Next we take the first 100 bits of this hash. We will use these 100 bits to build the Lamport Signature. Because we use 100 bits we should have generated 200 private keys (because each bit can be either 0 or 1 and we have 100 of these bits). We follow the same process as described above (e.g. if the bit is 0 we take the first value of a private key pair, otherwise the second). 
 
-We concatenate all these private keys together in one large string. This is our signature. However, we are not done yet. Now we must prove the 100 private keys are derived from the Merkle Tree we used to generate the private keys. To do this wel also add an authentication path to the signature.
+We concatenate all these private keys together in one large string. This is our signature. However, we are not done yet. Now we must prove the 100 private keys are derived from the Merkle Tree we used to generate the private keys. To do this we'll also add an authentication path to the signature.
 
 The authentication path allows someone who wants to verify the signature to recreate a small part of the sender's Merkle Tree. The goal is to reconstruct a single path in the Merkle Tree from bottom (leaf) to top (root). At the root of the Merkle Tree we will find the address of the sender. Effectively if the reconstructed path's root element matches the sender address we can be certain the signature was created by the actual sender.
 
