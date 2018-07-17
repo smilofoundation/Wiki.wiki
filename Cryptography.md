@@ -44,9 +44,17 @@ Because a Lamport private key should only be used once we need a way to easily g
 
 Next when signing a transaction we first hash the entire transaction using SHA256. Next we take the first 100 bits of this hash. We will use these 100 bits to build the Lamport Signature. Because we use 100 bits we should have generated 200 private keys (because each bit can be either 0 or 1 and we have 100 of these bits). We follow the same process as described above (e.g. if the bit is 0 we take the first value of a private key pair, otherwise the second). 
 
-We concatenate all these private keys together in one large string. This is our signature. However, we are not done yet. Now we must prove the 100 private keys are derived from the Merkle Tree we used to generate the private keys. To do this we'll also add an authentication path to the signature.
+We concatenate all these private keys together in one large string. We also include the hash of each private key not included. This is our signature. A valid signature for the bits 1011 could look something like this:
+`HASHED_PRIVATE_KEY_1:PRIVATE_KEY_2::PRIVATE_KEY_3:HASHED_PRIVATE_KEY_4::HASHED_PRIVATE_KEY_5:PRIVATE_KEY_6::HASHED_PRIVATE_KEY_7:PRIVATE_KEY_8`.
+
+However, we are not done yet. Now we must prove the 100 private keys and 100 public keys are derived from the Merkle Tree we used to generate the private keys. To do this we'll also add an authentication path to the signature.
 
 The authentication path allows someone who wants to verify the signature to recreate a small part of the sender's Merkle Tree. The goal is to reconstruct a single path in the Merkle Tree from bottom (leaf) to top (root). At the root of the Merkle Tree we will find the address of the sender. Effectively if the reconstructed path's root element matches the sender address we can be certain the signature was created by the actual sender.
+
+Let's say we have a Merkle Tree with 4 leaf nodes. This means we have a tree with three layers. The leaf nodes are numbered (from left to right) 1 to 4. The next layer (which contains 2 nodes) is numbered 1 to 2. The final layer (which only contains the root node) is simply numbered 1. In this scenario we used the private keys part of the leaf node 1 to create the initial signature. Because we included half the private key in its original form and the other half in a hashed form we can recreate the hashed value of leaf node 1. To reconstruct the value of its parent however we would also need the value of leaf node 2. Because of this we include this value as part of the authentication path. Right now a user can reconstruct the value of the center node 1 (because he can calculate the hashed value of leaf node 1 and has been given the hashed value of leaf node 2). Again we want to calculate the value of the node one layer up (in this case the root node). To do this we would also need the value of the center node 2. So this is the second value we include in the authentication path. At this point someone who wants to verify the signature has all the information he needs to reconstruct a path from a leaf node to the root node.
+
+When the authentication path is appended to the signature it might look like this:
+`HASHED_PRIVATE_KEY:PRIVATE_KEY::PRIVATE_KEY:HASHED_PRIVATE_KEY::HASHED_PRIVATE_KEY:PRIVATE_KEY::HASHED_PRIVATE_KEY:PRIVATE_KEY,AUTH_VALUE_1:AUTH_VALUE_2`
 
 # ZK-snarks
 zk-SNARKs is introduced by Zcash in the zcash protocol as a zero-knowledge cryptography.
