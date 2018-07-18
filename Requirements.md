@@ -31,7 +31,7 @@ The example may technically be incorrect, but the idea is that one side of the t
 
 A swift transaction allows a user to convert a specified number of non-anonymous tokens (from some address) into the same number of tokens belonging to a specified Smilo address. The swift transaction itself consists of a cryptographic commitment to a new coin, which specifies the coin's value, owner address, and (unique) serial number. The commitment is based on the SHA-256 hash function, and hides both the coin's value and owner address.
 
-For a swift transaction, the commitment contained therein is constructed so that that anyone can verify that the committed token has the claimed value.
+For a swift transaction, the commitment contained therein is constructed so that anyone can verify that the committed token has the claimed value.
 
 These types of transactions have practical use cases, such as: Anonymous donations, voting for political parties or presidents, sending personal tax reports etc. 
 
@@ -45,29 +45,30 @@ A private transaction allows a user to make a private transaction, by consuming 
 * the total value of the input coins equals the total value of the output coins.
 The private transaction consumes the input coins by revealing their serial numbers, but does not reveal any other information such as the values of the input or output coins, or the addresses of their owners. Optionally, the private transaction can also output some (non-anonymous) tokens. This last feature can be used to transfer tokens back into (non-anonymous) tokens or to pay transaction fees.
 
-For a private transaction, anyone can verify that the zero-knowledge proof contained therein is valid (and that a few other simple invariants hold). For efficiency, however, Smilo does not use "any" zero-knowledge proof, but leverages zero-knowledge Succinct Non-interactive Arguments of Knowledge (zk-SNARK) systems, which are zero-knowledge proofs that are particularly short and easy to verify. Specifically, Smilo uses zk-SNARKs constructed by SCIPR Lab, which are described in BCTV14; such proofs are less than 300 bytes long and can be verified in only a few milliseconds.
+For a private transaction, anyone can verify that the zero-knowledge proof contained therein is valid (and that a few other simple invariants hold). For efficiency, however, Smilo does not use "any" zero-knowledge proof, but leverages zero-knowledge Succinct Non-interactive Arguments of Knowledge (zk-SNARK) systems, which are zero-knowledge proofs that are particularly short and easy to verify. Specifically, Smilo uses zk-SNARKs constructed by [SCIPR Lab](http://www.scipr-lab.org/), which are described in BCTV14; such proofs are less than 300 bytes long and can be verified in only a few milliseconds.
 
 # Messages
 Contracts have the ability to send “messages” to other contracts. Messages are virtual objects that are never serialised and exist only in the Smilo execution environment. They can be conceived of as function calls.
 
-In other words, these messages are not your typical WhatsApp conversation. These messages are included in transactions on the blockchain and contain variables and/or data, which will trigger a certain action or execution within a smart contract. 
+In other words, these messages are not like your typical WhatsApp conversation. These messages are included in transactions on the blockchain and contain variables and/or data, which will trigger a certain action or execution within a smart contract. 
 
 # Smart Contracts
 One of the best features which will be implemented into the Smilo platform are hybrid smart contracts. Hybrid smart contracts are smart contracts which can be configured to be public or private. 
 
 Public smart contracts are visible through the blockchain explorer and hosted on full-node clients.
-
-Private smart contracts are only visible by the author and are hosten on the same full-node clients. 
+Private smart contracts are only visible by the author and are hosted on private or trusted full-node clients.
 
 # Scalability
-Where other blockchain platforms struggle with a large amount of transactions, is Smilo platform theoretically able to handle 8,000 transactions per second. This can only be reached with 16 second block times. 
+Where other blockchain platforms struggle with a large amount of transactions, is Smilo platform theoretically able to handle more then 5,000 transactions per second. This can only be reached with 16 second block times. 
 
 This amount of transactions per second makes Smilo platform ready for the future, where we expect large amounts of transactions to occur. 
 
 # Speed
-Each 16 seconds, a new block will be automatically generated and processed by users who manage nodes through our full node client. The full node client will become available on this GitHub when it is ready.
+Each 16 seconds, a new block will be automatically generated and processed by users who manage nodes through our full node client. The full node client will become available on GitHub when it is ready.
 
 # Safety
-Safety is essential for Smilo platform to become a successful blockchain platform. Smilo platform uses a lattice-based cryptographic mechanism. At present, quantum computers are presumably unable to quickly solve the shortest vector problem and the closest vector problem, which are the foundation of the Smilo platform's cryptography. 
+Safety is essential for Smilo platform to become a successful blockchain platform. Smilo platform uses Lamport signatures combined with hash trees. 
+
+* The Post Quantum Cryptography Study Group has recommended the use of Merkle signature scheme for long term security protection against quantum computers
 
 Smilo platform uses the zk-SNARK protocol for the verification of its private transactions. More information regarding the zk-SNARK protocol within the Smilo platform can be found [here](https://github.com/Smilo-platform/Wiki/wiki/Cryptography).
