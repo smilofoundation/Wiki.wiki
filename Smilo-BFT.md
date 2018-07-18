@@ -89,6 +89,16 @@ Creating a network of 19 * 19 + 20 = 381 nodes within a couple of networks. Sinc
 
 ![](https://github.com/Smilo-platform/Wiki/blob/master/images/Node%20network%20selection%20visualization.png?raw=true)
 
+### 99.9% Consensus
+Although we need > 66% consensus with Smilo BFT, a node will never add a block to his chain when DECLINED.
+Even when > 66% APPROVED (in both networks), and NODE A DECLINED, NODE A will not add the block to his chain, and therefore all followup-blocks neither.
+
+All Smilo Clients (like the API, Full Wallets, etc) are able to verify blocks and transactions too, providing a two-factor authentication for light clients. Clients can validate if it is connected to "Good actors" or "Bad actors", depending on the blockchain hash, and therefore decide to send a transaction to a Good or Bad actor.
+
+Since Smilo BFT Blacklist “Bad actors”, each Bad Actor will become an orphan/bad chain (fork).
+This makes Smilo 99.9% secure against sibling attacks.
+A real Sibling attack is therefor only possible with 100% “Bad actors”.
+
 ## Use case
 6 nodes are connected through 4 networks.
 
