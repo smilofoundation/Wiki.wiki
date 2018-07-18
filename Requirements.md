@@ -67,8 +67,8 @@ This amount of transactions per second makes Smilo platform ready for the future
 Each 16 seconds, a new block will be automatically generated and processed by users who manage nodes through our full node client. The full node client will become available on GitHub when it is ready.
 
 # Safety
-Safety is essential for Smilo platform to become a successful blockchain platform. Smilo platform uses Lamport signatures combined with hash trees. 
+Safety is essential for Smilo platform to become a successful blockchain platform. Smilo platform uses Lamport signatures combined with a Merkle signature scheme.
 
-* The Post Quantum Cryptography Study Group has recommended the use of Merkle signature scheme for long term security protection against quantum computers
+> The Post Quantum Cryptography Study Group has recommended the use of Merkle signature scheme (XMSS) for long term security protection against quantum computers [Post-Quantum Cryptography for Long-Term Security](https://pqcrypto.eu.org/docs/initial-recommendations.pdf)
 
 Smilo platform uses the zk-SNARK protocol for the verification of its private transactions. More information regarding the zk-SNARK protocol within the Smilo platform can be found [here](https://github.com/Smilo-platform/Wiki/wiki/Cryptography).
