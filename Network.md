@@ -40,7 +40,7 @@ Since correct blocks are broadcasted from adapter1 to adapter2, and vice versa, 
 
 **Example**
 
-Node A receive a block (COMMIT) on adapter 1. This block is broadcasted by a speaker or broadcasted by a node which already validated the block. (in this example the block is signed by the speaker and all is well (signature, hash, transactions, etc.) Since the block is valid, we [APPROVE](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT#approve) the block on the adapter1 network.
+Node A receive a block (COMMIT) on adapter 1. This block is broadcasted by a speaker or broadcasted by a node which already validated the block. (in this example the block is signed by the speaker and all is well (signature, hash, transactions, etc.)) Since the block is valid, we [APPROVE](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT#approve) the block on the adapter1 network.
 When >66% of the network has approved the block, Node A will broadcast to adapter2 (second network) and adapter3 (clients).
 
 Since we already know all nodes in adapter1 have received the block, we don't need to broadcast the block to this network. This prevents from getting the block 19 times broadcasted on adapter1 and adapter2. Reducing the network traffic > 80%.
