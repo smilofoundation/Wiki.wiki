@@ -31,13 +31,19 @@ The following rules are implemented to create structure in the network:
 * All nodes are connected to 2 networks
 * 2 Nodes are NOT connected to the same 2 networks
 * A network contains 2 till 20 nodes
-* A node unique ID is there public address.
-* A Full-node must contain 10.000 Smilo to show he's had a reason to secure the network (and prevent Sibling attacks)
+* A node unique ID is there public address, which will also be used to claim processing fees.
+* A Full-node must contain 10.000 Smilo to show he have a reason to secure the network (and prevent Sibling attacks)
 * A block/transaction will be validated by a network first
-  * If a node send false blocks it will be blacklisted and disconnected from a network. < 66% consensus
-  * If a network sends a false block it will be blacklisted and disconnected from the network. < 66% consensus
 
-This is an important feature for Smilo's protocol: Smilo Byzantine Fault Tolerance with Smilo Proof of Resource and Time (SPoRT). Where the network that generated the last block broadcasts a challenge to their surrounding network, which will determine the next speaker (which generates the next block). More information about SPoRT can be found on the [SPoRT page](https://github.com/Smilo-platform/Wiki/wiki/SPoRT)
+## Reducing network traffic
+Since correct blocks are broadcasted from adapter1 to adapter2, and vice versa, we reduce traffic dramatically.
+**Example**
+Node A receive a block (COMMIT) on adapter 1. This block is broadcasted by a speaker or broadcasted by a node which already validated the block. (in this example the block is signed by the speaker and all is well (signature, hash, transactions, etc.) Since the block is valid, we APPROVE the block on the adapter1 network.
+When >66% of the network has approved the block, Node A will broadcast to adapter2 (second network) and adapter3 (clients).
+
+Since we already know all nodes in adapter1 have received the block, we don't need to broadcast the block to this network. This prevents from getting the block 19 times broadcasted on adapter1 and adapter2. Reducing the network traffic > 80%.
+
+A important feature for Smilo's protocol is Smilo Byzantine Fault Tolerance with Smilo Proof of Resource and Time (SPoRT). Where the network that generated the last block broadcasts a challenge to their surrounding network, which will determine the next speaker (which generates the next block). More information about SPoRT can be found on the [SPoRT page](https://github.com/Smilo-platform/Wiki/wiki/SPoRT)
 
 # Blacklist
 Since all nodes are untrusted, but the node mission is to secure the network, each node can blacklist bad Actors.
