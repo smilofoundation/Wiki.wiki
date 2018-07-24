@@ -4,7 +4,7 @@ The Smilo Core connects default to the network as a client and becomes a node wh
 
 For visualisation, lets say that a full-node has 3 network adapters: adapter1, adapter2 and adapter3.
 
-![](https://github.com/Smilo-platform/Wiki/blob/master/images/Smilo%20node%20adapter%20visualization.jpeg?raw=true)
+![](https://raw.githubusercontent.com/Smilo-platform/Wiki/master/images/Smilo%20node%20adapters%20visualization.png)
 
 Full-nodes are connected to 2 node-networks (adapter1 and adapter2), clients are connected to adapter3 (each full-node has an adapter3 for clients). 
 
