@@ -18,6 +18,7 @@
 - [Network](https://github.com/Smilo-platform/Wiki/wiki/Network)
    - [Network of networks](https://github.com/Smilo-platform/Wiki/wiki/Network#network-of-networks)
    - [Blacklist](https://github.com/Smilo-platform/Wiki/wiki/Network#blacklist)
+   - [Sibling attack](https://github.com/Smilo-platform/Wiki/wiki/Network#sibling-attack)
 - [Smilo BFT](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT)
    - [Speaker](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT#speaker)
    - [COMMIT](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT#commit)
