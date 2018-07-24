@@ -27,6 +27,8 @@
 - [Smart Contracts](https://github.com/Smilo-platform/Wiki/wiki/Smart-Contracts)
    - [SmiloVM](https://github.com/Smilo-platform/Wiki/wiki/Smart-Contracts#smilovm)
    - [SmiloContracts](https://github.com/Smilo-platform/Wiki/wiki/Smart-Contracts#smilocontracts)
+   - [Private SmiloContracts](https://github.com/Smilo-platform/Wiki/wiki/Smart-Contracts#private-smilocontracts)
+   - [Solidity](https://github.com/Smilo-platform/Wiki/wiki/Smart-Contracts#solidity)
 - [Smilo & SmiloPay](https://github.com/Smilo-platform/Wiki/wiki/Smilo-SmiloPay)
    - [Smilo](https://github.com/Smilo-platform/Wiki/wiki/Smilo-SmiloPay#smilo)
    - [SmiloPay](https://github.com/Smilo-platform/Wiki/wiki/Smilo-SmiloPay#smilopay)
