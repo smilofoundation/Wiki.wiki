@@ -22,7 +22,7 @@ When the Smilo Core client becomes a full node, it will connect to a network of 
 
 The client connects to two node networks, consisting of 20 unique nodes. Since your own client is one of those 20, there will be 38 ((20-1)*2) unique nodes connected to each node. This is the same for every node, which will result in a network of networks. 
 
-![](https://github.com/Smilo-platform/Wiki/blob/master/images/networkOfNetworks.png?raw=true)
+![](https://raw.githubusercontent.com/Smilo-platform/Wiki/master/images/networkOfNetworks.png)
 
 The following rules are implemented to create structure in the network:
 * Smilo network exist of multiple networks of nodes
