@@ -43,51 +43,9 @@ Therefore the Smilo network needs to handle thousands of actors and all of them 
 If it cannot scale with demand then transactions will be delayed or never processed at all.
 
 To prevent every single actor communicating with every other actor, we bring structure to the network.
-And for structure we need rules.
+And for structure we need rules. [Read here more about the network.](https://github.com/Smilo-platform/Wiki/wiki/Network)
 
-**Rules**
-* Smilo network exist of multiple networks of nodes
-* All nodes are untrusted
-* All networks are untrusted
-* All nodes are connected to 2 networks
-* 2 Nodes are NOT connected to the same 2 networks
-* A network contains 2 till 20 nodes
-* A node unique ID is there public address.
-* A Full-node must contain 10.000 Smilo to show he's had a reason to secure the network (and prevent Sibling attacks)
-* A block/transaction will be validated by a network first
-  * If a node send false blocks it will be blacklisted and disconnected from a network. < 66% consensus
-  * If a network sends a false block it will be blacklisted and disconnected from the network. < 66% consensus
-
-**Smilo nodes (Actors)**
-Every Smilo node has 3 virtual "network adapters".
-Adapter 1 and 2 is used for building a p2p network with full-nodes.
-Adapter 3 is for client connections and does not support all functionalities from adapter 1 & 2.
-
-![](https://github.com/Smilo-platform/Wiki/blob/master/images/Smilo%20node%20adapters%20visualization.png?raw=true)
-
-The Smilo node adapters are connected to 2 different node networks, each containing up to 20 unique nodes.
-Making the total node connections: 19 + 19 = 38 unique nodes.
-
-Since these 19 nodes in the network are not allowed to connect to a second network containing > 1 node that is in the first network, each node is connected to 19 other unique nodes.
-Creating a network of 19 * 19 + 20 = 381 nodes within a couple of networks. Since more Full-nodes connect, the more networks are spawned to secure the blockchain.
-
-![](https://github.com/Smilo-platform/Wiki/blob/master/images/Smilo%20node%20connected%20networks.png?raw=true)
-
-![](https://github.com/Smilo-platform/Wiki/blob/master/images/Smilo%20network%20of%20networks.png?raw=true)
-
-### Business Rules
-* Testnet/Mainnet exist of multiple networks of nodes
-* All nodes are untrusted
-* All nodes are connected to 2 networks
-* 2 Nodes are NOT connected to the same 2 networks
-* A network contains 2 till 20 nodes
-* A node unique ID is there public address.
-* A node must contain a 10.000 Smilo to act as an 'Speaker'
-* A block/transaction will be validated by a network first
-* If a node send false blocks it will be blacklisted and disconnected from a network. < 66% consensus
-* If a network sends a false block it will be blacklisted and disconnected from the network. < 66% consensus
-
-![](https://github.com/Smilo-platform/Wiki/blob/master/images/Node%20network%20selection%20visualization.png?raw=true)
+### Smilo BFT+ with SPoRT
 
 ### 99.9% Consensus
 Although we need > 66% consensus with Smilo BFT, a node will never add a block to his chain when DECLINED.
@@ -98,86 +56,6 @@ All Smilo Clients (like the API, Full Wallets, etc) are able to verify blocks an
 Since Smilo BFT Blacklist “Bad actors”, each Bad Actor will become an orphan/bad chain (fork).
 This makes Smilo 99.9% secure against sibling attacks.
 A real Sibling attack is therefor only possible with 100% “Bad actors”.
-
-## Use case
-6 nodes are connected through 4 networks.
-
-### Network
-![](https://camo.githubusercontent.com/a2f27b2ad1a561fb44f1da6c5d1e3acd5fd3f544/68747470733a2f2f692e696d6775722e636f6d2f544950717a744d2e706e67)
-
-### Nodes
-![](https://github.com/Smilo-platform/Wiki/blob/master/images/Node%20network%20selection.png?raw=true)
-
-### Scaling with nodes
-
-**20 nodes per network**
-There are max 20 nodes in a network
-
-Network A: 20, Network B: 20, node X is the bridge between network A and network B: thus 20 + 20 -1 = 39 unique nodes.
-All nodes are connected to a second network that does not include a node from the network on the first adapter.
-Node X: network A + B
-Network A: 19 nodes
-Network B: 19 nodes
-
-Nodes from network A + B can connect to each other, resulting in 19 new networks.
-Total networks: 21
-Total nodes: 39
-
-Each new connecting node can connect to 2 the 19 new networks, each network has 18 connections available.
-Total available connections: 19 * 18 = 342 connections for 171 nodes.
-
-Total networks: 21
-Total nodes: 39 + 171 = 210
-
-Result:
-
-* All networks are not more then 1 step away.
-* A node is connected to 38 other nodes.
-* Each node verify 2 networks
-* A network can blacklist attackers
-* Broadcasting messages are reduced by 50% (from network A => network B, or vice versa)
-
-### Transaction
-
-**Node A receive a TX through RPC from a client.**
-* Node A validate TX
-* If TX is valid
-  * Put TX in PendingDataPool
-  * Broadcast TX to all peers in both networks  (N2, N4)
-* if TX is invalid, nothing happens. (TX is dropped and an error is returned to RPC client.)
-
-**Node A receive a TX through P2P from node B**
-* If TX is in PendingDataPool, do nothing
-* Node A validate TX from B (network N2)
-* If TX is valid
-  * Place TX in PendingDataPool 
-  * Broadcast TX to all peers in network N4  (N4: D,F)
-  * No need to broadcast to N2, B already broadcasted to N2 (N2: A, B, C)
-* if TX is invalid, nothing happens. (TX is dropped preventing further spread and DDos-attacks.)
-* Transaction might reach node again through second network, or in a block.
-  * B broadcast to N2 and N1
-  * A validates TX as invalid (N2)
-  * D validates TX as valid (N1)
-  * D broadcast TX over second network (N4)
-  * A is in N4 and will receive TX from D.
-  * (This will only happen if TX is probably valid)
-
-**Notes**
-Processing transactions are no security problem. This only turns TX into status pending.
-Even if nodes are damaged, meaning harm or hacked, you validate your own transactions before putting them into a pendingDataPool.
-The harm and fear is from transactions in blocks. These needs to be validated, which can take a lot of time.
-The pendingDataPool contains only validated TX's. To increase block validation we only need to validate transactions in blocks that are not present in the pendingDataPool.
-
-**PendingDataPool**
-There is no need to add a status to TX's in the pendingDataPool.
-They are all pending. It is no use to make them valid or invalid.
-
-If a TX is not in the first Block after validation it can be invalid.
-
-**Example:**
-TX-1000: Send 2 Smilo from address A to address B, valid because address A contains 3 Smilo
-Block100: TX-1001: Send 3 Smilo from address A to address C, valid because address A contains 3 Smilo, resulting in 0 Smilo
-Block101: contains TX-1000, pendingDataPool contains TX-1000, but is still invalid.
 
 # Speaker
 Each block will be generated by the speaker, which will be determined by the Smilo Proof of Resource Time (SPoRT) protocol. More info on the speaker and the selection of it can be found on the [SPoRT](https://github.com/Smilo-platform/Wiki/wiki/SPoRT) page. 
