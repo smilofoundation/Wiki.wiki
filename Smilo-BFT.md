@@ -20,6 +20,7 @@ To achieve consensus, the commander and every lieutenant must agree on the same 
 _A commander must send an order to his n-1 lieutenant such that:_
 
 _1. All loyal lieutenants obey the same order_
+
 _2. if the commander is loyal, then every loyal lieutenant obeys the order he sends._
 
 Even if the commander is a traitor, all lieutenants must still achieve consensus, taking a majority vote.
