@@ -1,6 +1,6 @@
 > This page is a collection of questions raised during presentations/meetings and have to be added to the wiki.
 
-## The SPoRT challenge is a bit vague, as well as the network size. In the SPoRT protocol description they state that per sport (tired of CaPs)-round 722 nodes can participate. But reminder, they also state that it is a permissionless network – I don’t see how that matches.
+# The SPoRT challenge is a bit vague, as well as the network size. In the SPoRT protocol description they state that per sport (tired of CaPs)-round 722 nodes can participate. But reminder, they also state that it is a permissionless network – I don’t see how that matches.
 
 Smilo is PoS based and Sport challenge is a term for an algorithm that has main purpose of determinate which is the fastest available node at that time. Considering some established conditions all nodes agreed previously. Anyone on the network is allowed to participate given it has the minimum of 10k smilos available for staking.
 
@@ -28,16 +28,16 @@ The used images are uncomplicated, in reality the network of networks have much 
 
 _How the network actually looks like with > 200 nodes. Networks are all criss-cross connected, preventing sibling networks._
 
-### The sport-protocol is a challenge based on resources and time (PoW, anyone?) which requires calculation. Of course, they can significantly reduce the PoW difficulty which requires less energy. Still, every round all participants start to calculate on their puzzles.
+# The sport-protocol is a challenge based on resources and time (PoW, anyone?) which requires calculation. Of course, they can significantly reduce the PoW difficulty which requires less energy. Still, every round all participants start to calculate on their puzzles.
 
 Every SPoRT challenge shall be held with all full nodes on a 1-network distance from the old speaker. The challenge is a simple PoW sum, to proof that the node is not busy, their chain is uptodate and they hold the correct chain. So that the actual speaker can understand which node has more available resources to perform computations for the network. Since the challenge is only performed by the nodes on a 1-network distance, the energy spending is a small fraction of a full network.
 
-### Once the sport challenge has been solved, the speaker will initiate a new challenge. If speaker1 does not initiate a challenge, speaker 2 will act as a backup and initiate a challenge. Timing-attacks come to mind here. Also, synchronizing time in such networks is extremely difficult
+# Once the sport challenge has been solved, the speaker will initiate a new challenge. If speaker1 does not initiate a challenge, speaker 2 will act as a backup and initiate a challenge. Timing-attacks come to mind here. Also, synchronizing time in such networks is extremely difficult
 
 All nodes keep a book of past and present speakers. The speakers are validated by the nodes. Since all nodes are aware of the speakers list the nodes only allow blocks from valid speakers. When speaker 1 is down/bad actor/crashed or 16 seconds has passed, Speaker 2 will act as a backup. In the worst case scenario, nodes get blocks from 2 different speakers: Speaker 1 & Speaker 2. Speaker 1 block is always the real block, unless the block is invalid (Good signature, good hash, bad transactions).
 At a given time a smilo network may have N speakers running together and creating blocks, but this won’t be an issue as the longest chain always prevails over the others. Good nodes when realise they are falling back or following a bad chain, will re-sync using the network state of another network close by.
 
-### Another attack that comes to mind, speaker 1 could initiate a challenge after speaker 2 initiated a challenge. However, speaker 1 send the challenge to another node before broadcasting it, which gives the other node a significant advantage in time. As there must be at least one block before a network can speak again, and 4 blocks must be present before the same node can become a speaker again, it requires 3 networks with 5 nodes distributed over these networks to break the protocol. So I need only 5/722= 0.007% of the network capacity to break the protocol. Compare this to Nakamoto consensus (51%) and BFT (66%)
+# Another attack that comes to mind, speaker 1 could initiate a challenge after speaker 2 initiated a challenge. However, speaker 1 send the challenge to another node before broadcasting it, which gives the other node a significant advantage in time. As there must be at least one block before a network can speak again, and 4 blocks must be present before the same node can become a speaker again, it requires 3 networks with 5 nodes distributed over these networks to break the protocol. So I need only 5/722= 0.007% of the network capacity to break the protocol. Compare this to Nakamoto consensus (51%) and BFT (66%)
 
 Speaker will only send the challenge after it creates the block and persist it successfully on blockchain, nodes will only receive and accept a challenge from current speaker and not from other nodes pretending to be speaker. If speaker 2 sent a challenge this means it was accepted as a current speaker. In such scenario, speaker 1 is no longer eligible to send messages.
 Also you are not considering the time required by the Fullnode to process the sport challenge and the attacker should be the first to answer for several consecutive rounds and that the speaker should not be part of the old speaker network.
@@ -58,7 +58,7 @@ This is only the price to attack the SPoRT protocol. As long as they obey all ot
 > The cost for a cloud mining rig with 264 servers ~ $15k month.
 > The profit will be 164.25 XSP.
 
-### So, the idea here is to use Nakamoto consensus (e.g. PoW, PoS type of protocols) in combination with BFT-type protocols. This is not new.
+# So, the idea here is to use Nakamoto consensus (e.g. PoW, PoS type of protocols) in combination with BFT-type protocols. This is not new.
 
 PoS and PoW is surely not new but the point here is the segregation of network in small chunks, 20 nodes in our case. It is much easier to control than treating a network with thousands of nodes together. Even to identify bad actors, when a chunk allows a bad actor to enter it means none of them are trustable. This is very hard to reproduce dealing thousands of nodes together. Highlight here is the capacity and velocity of detect intruders and block not only it but all others that allowed it to enter.
 
@@ -76,7 +76,7 @@ This also takes care of 'the fear of small networks in the network'.
 When there are 20 nodes in a network, one can get 20 times a block reward in the upcoming N blocks, while only speaking once.
 The netto block rewards result is equal, but the motivation is bigger.
 
-### Nodes can blacklist other nodes, but how will they re-enter the network?
+# Nodes can blacklist other nodes, but how will they re-enter the network?
 
 Nodes only blacklist nodes that act bad. (eg: Signing and creating invalid blocks), The node is blacklisted by all nodes that will not work with that node. Reentering the network in the same network is impossible, since nobody trust the node.
 To reenter the game the node owner must: 
@@ -85,11 +85,11 @@ To reenter the game the node owner must:
 
 A Smilo node need to have 10k Smilo on their address > 120 blocks, this is to prevent nodes hopping to speaker networks.
 
-### There is no proof of correctness of the protocol
+# There is no proof of correctness of the protocol
 
 This Q is mentioning the PoW stuff and I am right here the proof of correctness is the expected answer from proof of work, since our challenge is extremely easy there is only one possible result. Comparing with bitcoin where they are looking for a nonce, there are lots of possible answers what makes proof of correctness more relevant.
 
-### There seems to be no penalties for Byzantine behaviour of nodes (accept blacklisting); this is in contrast with, for example Casper, where slashing is used to penalize (Byzantine behaviour results in a reduction of funds) nodes. So, as long as I do not get blacklisted, I can attempt to attack the network without any costs.
+# There seems to be no penalties for Byzantine behaviour of nodes (accept blacklisting); this is in contrast with, for example Casper, where slashing is used to penalize (Byzantine behaviour results in a reduction of funds) nodes. So, as long as I do not get blacklisted, I can attempt to attack the network without any costs.
 
 We believe correct penalties are good practice. 
 Since a block is hashed and signed, we can verify and validate the incorrect actor, even when we don’t receive the block 1-on-1.
