@@ -1,4 +1,4 @@
-> This page is a collection of questions raised during presentations/meetings and have to be added to the wiki.
+> This page is a collection of questions raised during presentations/meetings and have to be added to the wiki! Therefore this page is always Work-In-Progress!
 
 # What does SPoRT do in your permissionless network?
 
