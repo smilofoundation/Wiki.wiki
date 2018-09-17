@@ -4,8 +4,9 @@ The Smilo Platform Community strongly believes in the security of the Smilo Plat
 The entire concept of blockchain technology is predicated upon the masternodes who maintain and propagate the network being incentivized to act in the best interests of the network as a whole.
 And because the network is decentralized, there aren’t intrinsic points of failure that could compromise huge numbers of network users at once.
 
-To protect Smilo Platform against different attacks, the Smilo platform has taken certain pre-cautious.
+To protect Smilo Platform against different attacks, the Smilo platform BFT+ Protocol has taken certain pre-cautious.
 
+# Is PoW, PoS, dPoS or Smilo BFT+ vulnerable for?
 | Attack Type | PoW | PoS | dPoS | Smilo BFT+ |
 |:-:|:-:|:-:|:-:|:-:|
 | Short range attack | no | yes | no | no |
@@ -21,8 +22,11 @@ To protect Smilo Platform against different attacks, the Smilo platform has take
 | Flood attack | | | | |
 
 *1:
+
 *2:
+
 *3:
+
 
 ## Short range attack
 
