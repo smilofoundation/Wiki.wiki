@@ -61,7 +61,7 @@ The profit will be 164.25 XSP.
 
 # So, the idea here is to combine PoW with BFT. This is not new.
 
-PoS and PoW is surely not new but the point here is the segregation of network in small chunks, 20 nodes in our case. It is much easier to control than treating a network with thousands of nodes together. Even to identify bad actors, when a chunk allows a bad actor to enter it means none of them are trustable. This is very hard to reproduce dealing thousands of nodes together. Highlight here is the capacity and velocity of intruders detection and not only block it but all others that allowed it to enter.
+PoS and PoW is surely not new but the point here is the segregation of network in small chunks, 20 nodes in our case. It is much easier to control than treating a network with thousands of nodes together. Even to identify bad actors, when a chunk allows a bad actor to enter it means none of them are trustable. This is very hard to reproduce dealing thousands of nodes together. The highlight here is the capacity and velocity of bad actor detection, allowing better and safer networks without delegating control.
 
 The goal on the network of networks is cooperation between nodes in a network.
 The block reward for being a speaker will be divided by the network, since they cooperate and all participate in securing the network. 
