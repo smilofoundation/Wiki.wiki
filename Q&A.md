@@ -106,10 +106,11 @@ The goal is to prevent possible attacks. Although penalties are great, it can ca
 Attempting to attack Smilo network without any costs is not possible.
 Computer resources and full nodes costs money. Bad blocks/transactions are not accepted by good actors. Even though a attacker wants to attack our network, bad blocks will only be added by bad actors. Creating a fork. To keep this fork up and running, the attacker need >66% of the resources up and running, containing enough Smilo to participate. 
 
-### Example:
-250 nodes are securing the network:
-84 nodes are ok!
-166 nodes are bad! = 165 * 10.000 = 1.66 Mio Smilo (>66% of the actors)
+Example:
+* 250 nodes are securing the network:
+* 84 nodes are ok!
+* 166 nodes are bad!
+* 166 * 10.000 = 1.66 Mio Smilo needed for an attack. (>66% of the actors)
 
 Even when the attacker pulls it off to create a bad block, the 84 good nodes will not add this block (because it is invalid). The next speaker in line (or the third, or the fourth, or the fifth) will create a correct block. This will be added to the nodes.
 
