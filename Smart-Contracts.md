@@ -18,3 +18,8 @@ currently only, platform to provide developers with the means to
 combine both public and private contracts on one and the same chain.
 
 Private Smart Contracts can be deployed only on private/trusted full-nodes instead of all nodes.
+
+# Solidity
+
+Since we are using the Ethereum Virtual Machine, the Smilo Platform will be 100% Ethereum compatible.
+This includes all smart contracts written in Solidity.
