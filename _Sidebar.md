@@ -41,10 +41,10 @@
   - [Finney Attack](https://github.com/Smilo-platform/Wiki/wiki/Attacks#finney-attack)
   - [Long range Attack](https://github.com/Smilo-platform/Wiki/wiki/Attacks#long-range-attack)
 - [Conclusion](https://github.com/Smilo-platform/Wiki/wiki/Conclusion)
-- [Ethereum](https://github.com/Smilo-platform/Wiki/wiki/Conclusion)
+- [Ethereum](https://github.com/Smilo-platform/Wiki/wiki/Ethereum)
 - [Acknowledgements](https://github.com/Smilo-platform/Wiki/wiki/Acknowledgements)
 - [References](https://github.com/Smilo-platform/Wiki/wiki/References)
-- [About us](https://github.com/Smilo-platform/Wiki/wiki/References)
+- [About us](https://github.com/Smilo-platform/Wiki/wiki/About-Us)
 - [Appendix A](https://github.com/Smilo-platform/Wiki/wiki/Appendix-A-Balance-SmiloPay-Comparison-table)
 - [Appendix B](https://github.com/Smilo-platform/Wiki/wiki/Appendix-B-Free-schedule)
 
