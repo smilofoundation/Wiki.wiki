@@ -1,0 +1,6 @@
+Smilo combines the best of blockchains with a safe and reliable “free from transaction costs”, making the large and complex smart contracts economically viable, stable and continuous. The Smilo network protocol is highly scalable and give real-time transaction feedback realized by the master node network. 
+
+A large number of users will have an excellent interactive experiences, which will change the impression that the blockchain transaction confirmation waiting time is too long. Blockchain industry is still in the early era and it is struggling to face the technology challenges, only by build it on the well-established technical approaches, step by step understanding deeply about the industry, the blockchain technology can reduce the overall risks-faced, and complete long-term goal of becoming the mainstream blockchain application platform. 
+
+The limitations of current technology will limit the popularity of blockchains in daily life, and price- speculations will continue for a long period of time. Smilo will not forget the original objective, aiming at improving the blockchain technology, exploring the
+application in various industries as its own responsibility, using decentralized technology and ideas to improve social operation efficiency, reducing the cost of social operations, and contributing to achieve a fairer society.

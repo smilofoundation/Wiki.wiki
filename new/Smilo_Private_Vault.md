@@ -11,3 +11,6 @@ Smilo Vault calculates a 32 byte shared key for the hashed key-exchange describe
 
 Ref: [link]( http://nacl.cr.yp.to/box.html)
 
+TweetNACL was audited and the source code was found to be bug-free. 
+
+Ref: [link](https://tweetnacl.js.org/audits/cure53.pdf) 
