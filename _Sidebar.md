@@ -8,5 +8,10 @@
    - [High throughput](https://github.com/Smilo-platform/Wiki/wiki/Key-features#high-throughput)
    - [Cost prediction](https://github.com/Smilo-platform/Wiki/wiki/Key-features#cost-prediction)
 - [Smilo](https://github.com/Smilo-platform/Wiki/wiki/Smilo)
-   - [Token creation]()
+   - [Token creation](https://github.com/Smilo-platform/Wiki/wiki/Smilo#smilo-token-creation)
+-[SmiloPay](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay)
+-[SmiloPay properties](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties)
+
+   
+   
 

@@ -1,10 +1,11 @@
-SmiloPay has two properties: 
-* Maximum SmiloPay
-* SmiloPay Recovery speed
+As mentioned before, the Smilo account has two properties regarding SmiloPay. 
+Both these properties depend on the amount of Smilo tokens in the account:
+- There will be a maximum amount of SmiloPay tokens.
+- The recovery speed of the SmiloPay tokens.
 
-See [Appendix A: Balance - SmiloPay comparison table]() for an overview. 
+For an overview of the SmiloPay properties, please visit [Appendix A: Balance - SmiloPay comparison table](https://github.com/Smilo-platform/Wiki/wiki/Appendix-A-Balance-SmiloPay-Comparison-table).
 
-##Calculate SmiloPay
+## Calculate SmiloPay
 
 The calculation of SmiloPay on a account:
 
@@ -13,9 +14,9 @@ The calculation of SmiloPay on a account:
 
 Where *BlockGap* is:
 
-*BlockGap* = ‘current block height’ – ‘the height of the last trading block on this account’
+*BlockGap = ‘current block height’ – ‘the height of the last trading block on this account’*
 
-##Calculate SmiloPay consumption by a transaction
+## Calculate SmiloPay consumption by a transaction
 
 The transaction Fee can be calculated by:
 
@@ -25,13 +26,14 @@ For example, a regular transaction cost 21000 Gas and the Gas price is 5 Gwei. (
 
 *TxFee = 21000 * 0.000000005 * 5000 = 0.525 SmiloPay*
 
-##SmiloPay Maximum
+## The maximum amount of SmiloPay
 
 Each account has a ‘SmiloPay Maximum’, based on the amount of Smilo the account holds.
 
 ![Smilopay](https://raw.githubusercontent.com/Smilo-platform/Wiki/master/images/maxsmilopay-calculation.png)
 
-##SmiloPay recovery speed
+## The recovery speed of SmiloPay
+The recovery speed of the SmiloPay tokens will also depend on the amount of Smilo tokens in the account. The recovery speed can be calculated by:
 
 ![recovery speed](https://raw.githubusercontent.com/Smilo-platform/Wiki/master/images/recoveryspeed-calculation.png)
 
