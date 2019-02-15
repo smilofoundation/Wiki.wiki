@@ -22,7 +22,13 @@
 - [Masternode blacklisting](https://github.com/Smilo-platform/Wiki/wiki/Masternode-blacklisting)
 - [Masternode block reward](https://github.com/Smilo-platform/Wiki/wiki/Masternode-block-reward)
 - [Smilo BFT +](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT)
-- [Smilo BFT+ benefits]()
-   
-   
-
+- [Smilo BFT+ benefits](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT-benefits)
+   - [Single chain removes forking](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT-benefits#single-chain-removes-forking)
+   -[lower effort to construct and validate blocks](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT-benefits#lower-effort-to-construct-and-validate-blocks)
+   - [super majority of nodes to validate a block](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT-benefits#super-majority-of-nodes-to-validate-a-block)
+- [Blocktime](https://github.com/Smilo-platform/Wiki/wiki/Blocktime)
+- [Performance](https://github.com/Smilo-platform/Wiki/wiki/Performance)
+- [Smilo Private Vault](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Private-Vault)
+- [Smilo Private Vault zksnarks](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Private-Vault-snarks)
+- [Smilo Masternodes]()
+ 

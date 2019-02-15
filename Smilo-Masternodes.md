@@ -2,7 +2,7 @@ The masternode, a concept derived from Dash's full-node server, exist at the nec
 
 Under the Smilo BFT+ consensus mechanism, the masternode group replaces the miner role in the PoW mechanism to jointly handle transaction verification, and broadcast work. The Smilo masternode server requirements can meet general cloud services, and the node server requirements allow the network to be more decentralized. The requirement to become the Smilo masternode is to hold 20.000 Smilo and set up a fast enough server to handle all requests. If a Masternode cannot keep up with the other masternodes, it will not generate blocks, but be active as a network validator.
 
-##Masternode responsibilities
+## Masternode responsibilities
 The responsibilities of the masternode include:
 
 * Transaction Verification: 
@@ -13,7 +13,7 @@ The community has voting rights on the proposals, so the proposal will reflect t
 
 Initially, to be a Masternode on the Smilo chain, the individual or entity voluntarily discloses who they are (identity and reputation by extension) by submitting to a (KYC) procedure and being able to satisfy the minimum requirements set by the Foundation  in exchange for the right to validate and produce blocks.
 
-##Operating masternodes
+## Operating masternodes
 Requirements** for becoming a masternode:
 * Hold 20.000 Smilo
 * The masternode should have an independent IP address
