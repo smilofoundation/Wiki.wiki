@@ -2,7 +2,7 @@
 - [Introduction](https://github.com/Smilo-platform/Wiki/wiki/Introduction)
 - [Key features](https://github.com/Smilo-platform/Wiki/wiki/Key-features)
    - [Free transactions](https://github.com/Smilo-platform/Wiki/wiki/Key-features#free-transactions)
-   - [Transactions](https://github.com/Smilo-platform/Wiki/wiki/Requirements#transactions)
+   - [GDPR Compliant](https://github.com/Smilo-platform/Wiki/wiki/Key-features#gdpr-compliant-private-vault-private-smart-contracts)
    - [Normal Tx](https://github.com/Smilo-platform/Wiki/wiki/Requirements#normal-tx)
    - [Swift Tx](https://github.com/Smilo-platform/Wiki/wiki/Requirements#swift-tx)
    - [Private Tx](https://github.com/Smilo-platform/Wiki/wiki/Requirements#private-tx)
