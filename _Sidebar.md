@@ -24,8 +24,8 @@
 - [Smilo BFT +](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT)
 - [Smilo BFT+ benefits](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT-benefits)
    - [Single chain removes forking](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT-benefits#single-chain-removes-forking)
-   -[lower effort to construct and validate blocks](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT-benefits#lower-effort-to-construct-and-validate-blocks)
-   - [super majority of nodes to validate a block](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT-benefits#super-majority-of-nodes-to-validate-a-block)
+   - [Lower effort to construct and validate blocks](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT-benefits#lower-effort-to-construct-and-validate-blocks)
+   - [Super majority of nodes to validate a block](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT-benefits#super-majority-of-nodes-to-validate-a-block)
 - [Blocktime](https://github.com/Smilo-platform/Wiki/wiki/Blocktime)
 - [Performance](https://github.com/Smilo-platform/Wiki/wiki/Performance)
 - [Smilo Private Vault](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Private-Vault)
@@ -34,5 +34,21 @@
    - [Masternode responsibilities](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Masternodes#masternode-responsibilities)
    - [Operating masternodes](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Masternodes#operating-masternodes)
 - [Attacks](https://github.com/Smilo-platform/Wiki/wiki/Attacks)
+  - [66% Attack](https://github.com/Smilo-platform/Wiki/wiki/Attacks#66-attack)
+  - [Double spending Attack](https://github.com/Smilo-platform/Wiki/wiki/Attacks#double-spending-attack)
+  - [Sybil Attack](https://github.com/Smilo-platform/Wiki/wiki/Attacks#sybil-attack)
+  - [DDos Attack](https://github.com/Smilo-platform/Wiki/wiki/Attacks#ddos-attack)
+  - [Finney Attack](https://github.com/Smilo-platform/Wiki/wiki/Attacks#finney-attack)
+  - [Long range Attack](https://github.com/Smilo-platform/Wiki/wiki/Attacks#long-range-attack)
+- [Conclusion](https://github.com/Smilo-platform/Wiki/wiki/Conclusion)
+- [Ethereum](https://github.com/Smilo-platform/Wiki/wiki/Conclusion)
+- [Acknowledgements](https://github.com/Smilo-platform/Wiki/wiki/Acknowledgements)
+- [References](https://github.com/Smilo-platform/Wiki/wiki/References)
+- [About us](https://github.com/Smilo-platform/Wiki/wiki/References)
+- [Appendix A](https://github.com/Smilo-platform/Wiki/wiki/Appendix-A-Balance-SmiloPay-Comparison-table)
+- [Appendix B](https://github.com/Smilo-platform/Wiki/wiki/Appendix-B-Free-schedule)
+
+
+
   
  
