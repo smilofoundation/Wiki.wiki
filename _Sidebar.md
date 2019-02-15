@@ -11,7 +11,12 @@
    - [Token creation](https://github.com/Smilo-platform/Wiki/wiki/Smilo#smilo-token-creation)
 -[SmiloPay](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay)
 -[SmiloPay properties](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties)
-
+   -[Calculate SmiloPay balance](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties#calculate-smilopay)
+   -[Calculate Smilopay consumption](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties#calculate-smilopay-consumption-by-a-transaction)
+   -[maximum amount of SmiloPay](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties#the-maximum-amount-of-smilopay)
+   -[recovery speed](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties#the-recovery-speed-of-smilopay)
+-[Smilo Network Protocol](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Network-Protocol)
+   -[Smilo Universe]()
    
    
 

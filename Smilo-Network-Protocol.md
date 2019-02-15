@@ -6,7 +6,7 @@ This will keep the Smilo Network Protocol Fast, Secure and Scalable. No matter h
 
 ![SmiloUniverse](https://raw.githubusercontent.com/Smilo-platform/Wiki/master/images/networkOfNetworks.png)
 
-##The Smilo Universe
+## The Smilo Universe
 
 * Each sun is a masternode
 * Each planet is a masternode
@@ -19,7 +19,7 @@ This will keep the Smilo Network Protocol Fast, Secure and Scalable. No matter h
 * There is no limit on the amount of galaxies
 * Clients / Light-nodes are part of the universe and will verify the galaxies
 
-##Virtual networks and network traffic decrease
+## Virtual networks and network traffic decrease
 The masternode has 3 virtual networks:
 * Galaxy A
 * Galaxy B
