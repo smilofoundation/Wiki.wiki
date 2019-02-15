@@ -13,8 +13,8 @@
 - [SmiloPay properties](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties)
    - [Calculate SmiloPay balance](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties#calculate-smilopay)
    - [Calculate Smilopay consumption](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties#calculate-smilopay-consumption-by-a-transaction)
-   - [maximum amount of SmiloPay](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties#the-maximum-amount-of-smilopay)
-   - [recovery speed](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties#the-recovery-speed-of-smilopay)
+   - [Maximum amount of SmiloPay](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties#the-maximum-amount-of-smilopay)
+   - [Recovery speed](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties#the-recovery-speed-of-smilopay)
 - [Smilo Network Protocol](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Network-Protocol)
    - [Smilo Universe](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Network-Protocol#the-smilo-universe)
    - [Virtual networks](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Network-Protocol#virtual-networks-and-network-traffic-decrease)
@@ -30,5 +30,9 @@
 - [Performance](https://github.com/Smilo-platform/Wiki/wiki/Performance)
 - [Smilo Private Vault](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Private-Vault)
 - [Smilo Private Vault zksnarks](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Private-Vault-snarks)
-- [Smilo Masternodes]()
+- [Smilo Masternodes](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Masternodes)
+   - [Masternode responsibilities](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Masternodes#masternode-responsibilities)
+   - [Operating masternodes](https://github.com/Smilo-platform/Wiki/wiki/Smilo-Masternodes#operating-masternodes)
+- [Attacks](https://github.com/Smilo-platform/Wiki/wiki/Attacks)
+  
  
