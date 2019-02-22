@@ -1,4 +1,4 @@
-Below table can be used as a basic reference. The maximum and average transactions per block calculations are based on a GasPrice of 0.000000001 (1 Gwei)
+Below table can be used as a basic reference. The maximum and average transactions per block calculations are based on a GasPrice of 0.000000001 (1 Gwei) and a Transaction of 21000 GAS (default transaction).
 
 
 | Balance | MaxGas | MaxSmiloPay | Recovery Speed | Max TX per Block | Avg TX per Block | Full Charge duration |
