@@ -7,7 +7,7 @@ For an overview of the SmiloPay properties, please visit [Appendix A: Balance - 
 
 ## Calculate SmiloPay
 
-The calculation of SmiloPay on a account:
+The calculation of SmiloPay on an account:
 
 
 *SmiloPay = Min(MaxSmiloPay, BlockGap * RecoverySpeed)*
