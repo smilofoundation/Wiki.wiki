@@ -24,7 +24,7 @@ The transaction Fee can be calculated by:
 
 For example, a regular transaction cost 21000 Gas and the Gas price is 5 Gwei. (5Gwei = 0.000000005 Smilo). Then a normal transaction will cost:
 
-*TxFee = 21000 * 0.000000005 * 5000 = 0.000105 SmiloPay*
+*TxFee = 21000 * 0.000000005 = 0.000105 SmiloPay*
 
 ## The maximum amount of SmiloPay
 
