@@ -17,7 +17,7 @@ Below table can be used as a basic reference. The maximum and average transactio
 
 For reference only, production values might change according to Gas Price. 
 
-<!--![MaxSmiloPay](https://raw.githubusercontent.com/Smilo-platform/Wiki/master/images/MaxSmilopay.png)
+![MaxSmiloPay](https://raw.githubusercontent.com/Smilo-platform/Wiki/master/images/MaxSmilopay.png)
 ![MaxSmiloPay](https://raw.githubusercontent.com/Smilo-platform/Wiki/master/images/AverageTxBlock.png)
 ![MaxSmiloPay](https://raw.githubusercontent.com/Smilo-platform/Wiki/master/images/MaxTxBlock.png)
-![MaxSmiloPay](https://raw.githubusercontent.com/Smilo-platform/Wiki/master/images/RecoverySpeed.png) -->
+![MaxSmiloPay](https://raw.githubusercontent.com/Smilo-platform/Wiki/master/images/RecoverySpeed.png)
