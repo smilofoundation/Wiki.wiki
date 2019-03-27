@@ -8,5 +8,3 @@ The Smilo Blockchain is designed to tackle the above problems. It does not just 
 The Smilo Blockchain uses Ethereum as a vendor lib, and extends some essential building blocks of Ethereum (e.g., the account model, EVM, modified Patricia tree, Web3.js, RLP encoding method and many more) implementing new technical features that are tailor made for the actual needs of both enterprise and individual users. 
 
 We believe that the new features give both users and developers added flexibility and powerful tools to achieve their goals, thus contribute to the Ethereum ecosystem and pay back to the community in areas where Ethereum is just not focusing at the moment, but are very much needed for broader adoption.
-
-<3 go-ethereum & golang
