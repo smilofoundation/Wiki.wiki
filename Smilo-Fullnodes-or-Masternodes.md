@@ -4,7 +4,7 @@ Under the Smilo BFT+ consensus mechanism, the fullnode group replaces the miner 
 
 If a fullnode cannot keep up with the other fullnodes, it will not generate blocks and consequently will be evicted by the community.
 
-If you want to be able to contribute to the community but does not have the time and dedication to run a Fullnode, you can operate a normal node with any requirements you may see fit. A normal node does not create blocks or sign on the consensus votes, but validates blocks and relay transactions, consequently helping the network.
+If you want to be able to contribute to the community but does not have the time and dedication to run a Fullnode, you can operate a normal node with any requirements you may see fit. A normal node does not create blocks or sign on the consensus votes, but validates blocks and relay transactions, consequently helps the network.
 
 ## Fullnode responsibilities
 The responsibilities of the fullnode include:
