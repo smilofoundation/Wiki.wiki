@@ -9,6 +9,7 @@
    - [Cost prediction](https://github.com/Smilo-platform/Wiki/wiki/Key-features#cost-prediction)
 - [Smilo](https://github.com/Smilo-platform/Wiki/wiki/Smilo)
    - [Token creation](https://github.com/Smilo-platform/Wiki/wiki/Smilo#smilo-token-creation)
+   - [Token metrics](https://github.com/Smilo-platform/Wiki/wiki/Smilo-tokenmetrics)
 - [SmiloPay](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay)
 - [SmiloPay properties](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties)
    - [Calculate SmiloPay balance](https://github.com/Smilo-platform/Wiki/wiki/SmiloPay-Properties#calculate-smilopay)
