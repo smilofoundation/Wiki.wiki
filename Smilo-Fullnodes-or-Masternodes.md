@@ -1,6 +1,10 @@
 The fullnode (or masternode a concept derived from Dash's full-node servers), exist at the necessary service facility to ensure that the blockchain provides certain services and basic performance. In the Dash network, the  masternode operates based on the Proof of Stake (PoS) mechanism and forms a conceptual double-layer network together with the miner node responsible for completing the Proof Of Work mechanism (PoW).
 
-Under the Smilo BFT+ consensus mechanism, the fullnode group replaces the miner role in the PoW mechanism to jointly handle transaction verification, and broadcast work. The Smilo fullnode server requirements meet general cloud services, and the node server requirements allow the network to be more decentralised. To become a Smilo fullnode you will need to hold 20.000 Smilo and set up a fast enough server to handle all the requests. If a fullnode cannot keep up with the other fullnodes, it will not generate blocks, but it will be active as a network validator.
+Under the Smilo BFT+ consensus mechanism, the fullnode group replaces the miner role in the PoW mechanism to jointly handle transaction verification, and broadcast work. The Smilo fullnode server requirements meet general cloud services, and the node server requirements allow the network to be more decentralised. To become a Smilo fullnode you will need to hold 20.000 Smilo and set up a fast enough server to handle all the requests. 
+
+If a fullnode cannot keep up with the other fullnodes, it will not generate blocks and consequently will be evicted by the community.
+
+If you want to be able to contribute to the community but does not have the time and dedication to run a Fullnode, you can operate a normal node with any requirements you may see fit. A normal node does not create blocks or sign on the consensus votes, but validates blocks and relay transactions, consequently helping the network.
 
 ## Fullnode responsibilities
 The responsibilities of the fullnode include:
