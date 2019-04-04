@@ -29,5 +29,14 @@ Requirements** for becoming a fullnode:
 * Minimum Network connection - 1 Gbps
 * Intel® Xeon® Processor 2xE5-2670 or equal/better
 
+# Basic Qualifications:
+* Strong knowledge on Linux/UNIX management tools
+* RHCSA certification or equivalent professional experience (+5 years of experience as a Linux Systems Administrator)
+* Solid understanding of information security best practices. 
+* Experience working with file and system maintenance procedures
+* Experience working with software installation/upgrading procedures
+* Experience working with computer hardware for installation and upgrades
+* Bachelor's degree or equivalent professional experience
+
 # Submit your application
 In order to apply your fullnode, please have in hands your fullnode enode address and submit your application via gdocs form: https://docs.google.com/forms/d/1ARkWIPYxosYWelsB_wIk_kiovHZs72WI3JlYetk0n0M/ 
