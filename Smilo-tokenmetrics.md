@@ -1,6 +1,5 @@
 Tokenmetrics
 Total supply: 350.000.000 Smilo
-Circulating supply: 0 Smilo
 
 The total supply of Smilo will be 350 Million Smilo to be gradually accumulated over the  course of the next 100+ years to be distributed through masternodes.
 
