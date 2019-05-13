@@ -41,6 +41,7 @@
   - [DDos Attack](https://github.com/Smilo-platform/Wiki/wiki/Attacks#ddos-attack)
   - [Finney Attack](https://github.com/Smilo-platform/Wiki/wiki/Attacks#finney-attack)
   - [Long range Attack](https://github.com/Smilo-platform/Wiki/wiki/Attacks#long-range-attack)
+- [NOT A ICO](https://github.com/Smilo-platform/Wiki/wiki/NOT-A-ICO)
 - [Conclusion](https://github.com/Smilo-platform/Wiki/wiki/Conclusion)
 - [Ethereum](https://github.com/Smilo-platform/Wiki/wiki/Ethereum)
 - [Acknowledgements](https://github.com/Smilo-platform/Wiki/wiki/Acknowledgements)
