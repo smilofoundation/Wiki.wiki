@@ -1,3 +1,5 @@
+Launched on March 8th, 2019, Smilo is a cryptocurrency focused on making permissioned ledgers obsolete. The developers want Smilo to be Open, public, border-less, censorship resistant, neutral. Smilo was launched without a premine, ICO, or founders rewards and relies on donations to support the long-term development of the project.
+
 There was never and will never be a ICO for Smilo. We are super proud to be a community driven project.
 
 Smilo Mainnet is live, we invite developers to engage with us and test us out. All code is on GitHub and open source. Through the Smilo Foundation, based in The Netherlands, we are offering enterprise solutions to any organisation who wants to offer their clients the mentioned privacy and transparency. 
