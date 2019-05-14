@@ -6,3 +6,5 @@ Smilo Mainnet is live, we invite developers to engage with us and test us out. A
 Our community of developers is not paid in advance, our project did no pre-mining and all the earnings depend on the product that the community is creating, thus motivating the community to work harder. Smilo Mainnet is live, and we are super thankful to this super community that helped to make this a successful launch. Being fully focused on delivering a high quality, solid and innovative project, and also being self-funded with no hefty ICO budgets.
 
 Smilo’s development is not motivated by profit for either its developers or early adopters. In order to finance the project and guarantee its future, we invite everyone who sees potential to consider donating/investing to the project, and we hope that the vibrant cryptocurrency community will help Smilo to achieve its goal of making permissioned ledgers obsolete.
+
+#NO-ICO #ICO-FREE #NOT-AN-ICO
