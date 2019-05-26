@@ -1,6 +1,6 @@
 - [Home](https://github.com/Smilo-platform/Wiki/wiki)
 - [Introduction](https://github.com/Smilo-platform/Wiki/wiki/Introduction)
-- [NOT A ICO](https://github.com/Smilo-platform/Wiki/wiki/NOT-A-ICO)
+- [NOT AN ICO](https://github.com/Smilo-platform/Wiki/wiki/NOT-AN-ICO)
 - [Key features](https://github.com/Smilo-platform/Wiki/wiki/Key-features)
    - [Free transactions](https://github.com/Smilo-platform/Wiki/wiki/Key-features#free-transactions)
    - [GDPR Compliant](https://github.com/Smilo-platform/Wiki/wiki/Key-features#gdpr-compliant-private-vault-private-smart-contracts)
