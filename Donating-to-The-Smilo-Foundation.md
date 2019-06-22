@@ -19,7 +19,7 @@ Interested in contributing? You can jump straight to it by clicking on one of th
 * Community Bridge: https://liberapay.com/smilofoundation/
 * LiberaPay: https://liberapay.com/smilofoundation/ 
 * IssueHunt: https://issuehunt.io/r/Smilo-platform/go-smilo
-
+* BeerPay: https://beerpay.io/Smilo-platform/go-smilo
 
 
 Remember; Smilo Foundation produces only free and open-source software, and it will continue to be this way regardless of whether you donate or not, so please do not feel obligated to contribute to the project; we want every user to enjoy the benefits of our blockchain regardless of their financial circumstances. However, if you have the cash to spare and would like to help Smilo Foundation continued growth, we would be very grateful for any support you can provide!
