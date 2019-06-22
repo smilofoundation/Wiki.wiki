@@ -8,3 +8,5 @@ Our community of developers is not paid in advance, our project did no pre-minin
 Smilo’s development is not motivated by profit for either its developers or early adopters. In order to finance the project and guarantee its future, we invite everyone who sees potential to consider donating/investing to the project, and we hope that the vibrant cryptocurrency community will help Smilo to achieve its goal of making permissioned ledgers obsolete.
 
 #NO-ICO #ICO-FREE #NOT-AN-ICO
+
+See also: [Donating](https://github.com/Smilo-platform/Wiki/wiki/Donating-to-The-Smilo-Foundation)
