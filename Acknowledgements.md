@@ -1,4 +1,4 @@
-Special thanks to Nickel van de Mortel, Michael Hassan, Jesper Winkelhorst, Fabio Cruz and Cristiano Mazzon for reviewing this technical paper. For the good input, corrections on bad language and the many reads.
+Special thanks to Patrick Joore, Nickel van de Mortel, Michael Hassan, Jesper Winkelhorst, Fabio Cruz and Cristiano Mazzon for reviewing this technical paper. For the good input, corrections on bad language and the many reads.
 
 Satoshi Nakamoto, Thank you for creating this amazing world changing technology we call Blockchain, and for giving it freely to the world. Thank you for giving us the tools we need to free ourselves (if only a little) from untrusted third parties. 
 
