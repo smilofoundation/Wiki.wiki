@@ -1,3 +1,5 @@
+* For automated calculations, please visit [SmiloPay](https://smilopay.io/) website.
+
 As mentioned before, the Smilo account has two properties regarding SmiloPay. 
 Both these properties depend on the amount of Smilo tokens in the account:
 - There will be a maximum amount of SmiloPay tokens.
