@@ -19,8 +19,8 @@ This foundation determine the following:
 ## LEGAL info:
 * Legal name: Smilo Foundation
 * Business name: Stichting Smilo Foundation
-* VAT number: NL859632040B01
-* Chamber of Commerce Registration Number: 73697265B01
+* VAT: NL859632040B01
+* Chamber of Commerce Registration Number (KvK): 73697265
 * Registration date: 16-01-2019
 * Registration authority: Gemeente Rotterdam
 * Street name and number: Lusthofstraat 17 B
