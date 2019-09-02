@@ -2,7 +2,7 @@ Smilo Platform is a unique full-featured hybrid blockchain platform that will be
 
 This foundation determine the following: 
 
-## STATUTES.
+## STATUTES
 
 ### Article 1.
 1. The foundation bears the name: Stichting Smilo Foundation.
@@ -16,7 +16,7 @@ This foundation determine the following:
 5. The costs incurred by directors in the performance of their duties will be reimbursed to them by the foundation.
 6. The board may award a remuneration to eligible directors.
 
-## LEGAL info:
+## LEGAL
 * Legal name: Smilo Foundation
 * Business name: Stichting Smilo Foundation
 * VAT: NL859632040B01
