@@ -1,7 +1,5 @@
 Welcome to the Smilo Platform wiki!
 
-> # The Smilo Platform wiki is currently "work in progress" and will be updated daily / weekly.
-
 # Table of Contents
 * [Home](https://github.com/Smilo-platform/Wiki/wiki/Home)
   * [Page titles](https://github.com/Smilo-platform/Wiki/wiki#page-titles)
