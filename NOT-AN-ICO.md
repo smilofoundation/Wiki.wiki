@@ -9,4 +9,4 @@ Smilo’s development is not motivated by profit for either its developers or ea
 
 #NO-ICO #ICO-FREE #NOT-AN-ICO
 
-See also: [Donating](https://github.com/Smilo-platform/Wiki/wiki/Donating-to-The-Smilo-Foundation)
+See also: [Donating](https://github.com/smilofoundation/Wiki/wiki/Donating-to-The-Smilo-Foundation)

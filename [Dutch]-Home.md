@@ -1,7 +1,7 @@
 Welkom op de Smilo Platform wiki!
 
 # Inhoudsopgave
-* [Home](https://github.com/Smilo-platform/Wiki/wiki/[Dutch]-Home)
+* [Home](https://github.com/smilofoundation/Wiki/wiki/[Dutch]-Home)
   * [Introductie](#Introductie)
 * [voorbeeld]()
 * [voorbeeld]()
@@ -13,7 +13,7 @@ Dit is de community-onderhouden wiki die alle informatie bevat over de laatste g
 
 Voor een introductie in GitHub wikis, zie [hier](https://help.github.com/articles/about-github-wikis/).
 
-Ingelogde GitHub gebruikers kunnen bestanden bewerken en toevoegen via de browser of lokaal. Om de wiki lokaal te bekijken, ope een terminal en start `git clone https://github.com/Smilo-Platform/Wiki.wiki.git`. De bestanden zijn via een file explorer te bekijken.
+Ingelogde GitHub gebruikers kunnen bestanden bewerken en toevoegen via de browser of lokaal. Om de wiki lokaal te bekijken, ope een terminal en start `git clone https://github.com/smilofoundation/Wiki.wiki.git`. De bestanden zijn via een file explorer te bekijken.
 
 ## Pagina titels
 **Verander GEEN pagina titels**, aangezien dat de link veranderd. In het bijzonder, als de titel van een pagina wijzigt, zal elke koppeling daarnaar verwijzen naar een lege pagina. (In het geval van deze pagina zal ook het tabblad Wiki in de kop van deze repository, evenals elke link naar de startpagina, verwijzen naar een lijst met pagina's.) Als u de titel echt wilt wijzigen, maakt u een nieuwe pagina met de nieuwe titel, verplaats de inhoud van de oude pagina naar de nieuwe pagina en update de oude pagina met een omleidingslink naar de nieuwe pagina. Als u een pagina wilt vertalen, maakt u een nieuwe pagina en vertaalt u daar het origineel. Overweeg een voorbeeld van uw wijzigingen voordat u ze opslaat en repareer ze als u fouten ontdekt. Als je toevallig wordt verwezen naar een pagina die niet bestaat met een prompt om een ​​nieuwe pagina te maken, doe dat dan, zonder de titel te veranderen. Controleer vervolgens de geschiedenis van de nieuw gemaakte pagina. Het kan zijn dat er een geschiedenis van wijzigingen is op de pagina die u zojuist hebt gemaakt, waarbij de op één na laatste wijziging (ten tweede aan het maken van de pagina) is dat iemand de pagina hernoemde. Als dit het geval is, corrigeert u de pagina (herstelt u deze naar de revisie voordat de titel is gewijzigd of verwijst u door naar de nieuwe pagina).

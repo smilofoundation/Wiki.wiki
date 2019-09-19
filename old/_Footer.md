@@ -1,2 +1,2 @@
-| [English](https://github.com/Smilo-platform/Wiki/wiki) 
-| [Nederlands](https://github.com/Smilo-platform/Wiki/wiki/[Dutch]-Home) 
+| [English](https://github.com/smilofoundation/Wiki/wiki) 
+| [Nederlands](https://github.com/smilofoundation/Wiki/wiki/[Dutch]-Home) 

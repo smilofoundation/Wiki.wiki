@@ -5,7 +5,7 @@ Both these properties depend on the amount of Smilo tokens in the account:
 - There will be a maximum amount of SmiloPay tokens.
 - The recovery speed of the SmiloPay tokens.
 
-For an overview of the SmiloPay properties, please visit [Appendix A: Balance - SmiloPay comparison table](https://github.com/Smilo-platform/Wiki/wiki/Appendix-A-Balance-SmiloPay-Comparison-table).
+For an overview of the SmiloPay properties, please visit [Appendix A: Balance - SmiloPay comparison table](https://github.com/smilofoundation/Wiki/wiki/Appendix-A-Balance-SmiloPay-Comparison-table).
 
 ## Calculate SmiloPay
 

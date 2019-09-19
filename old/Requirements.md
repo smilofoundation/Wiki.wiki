@@ -60,7 +60,7 @@ Private smart contracts are only visible by the author and are hosted on private
 
 # Scalability
 Where other blockchain platforms struggle with a large amount of transactions, is Smilo platform theoretically able to handle more then 5,000 transactions per second. This can only be reached with 16 second block times.
-Our consensus protocol exist of the [Smilo BFT](https://github.com/Smilo-platform/Wiki/wiki/Smilo-BFT) and a [network of networks](https://github.com/Smilo-platform/Wiki/wiki/Network#network-of-networks), which allows us to easily implement sharding on our blockchain.
+Our consensus protocol exist of the [Smilo BFT](https://github.com/smilofoundation/Wiki/wiki/Smilo-BFT) and a [network of networks](https://github.com/smilofoundation/Wiki/wiki/Network#network-of-networks), which allows us to easily implement sharding on our blockchain.
 
 This amount of transactions per second makes Smilo platform ready for the future, where we expect large amounts of transactions to occur. 
 
@@ -72,4 +72,4 @@ Safety is essential for Smilo platform to become a successful blockchain platfor
 
 > The Post Quantum Cryptography Study Group has recommended the use of Merkle signature scheme (XMSS) for long term security protection against quantum computers [Post-Quantum Cryptography for Long-Term Security](https://pqcrypto.eu.org/docs/initial-recommendations.pdf)
 
-Smilo platform uses the zk-SNARK protocol for the verification of its private transactions. More information regarding the zk-SNARK protocol within the Smilo platform can be found [here](https://github.com/Smilo-platform/Wiki/wiki/Cryptography).
+Smilo platform uses the zk-SNARK protocol for the verification of its private transactions. More information regarding the zk-SNARK protocol within the Smilo platform can be found [here](https://github.com/smilofoundation/Wiki/wiki/Cryptography).

@@ -8,7 +8,7 @@ The SPoRT Challenge is initiated each round by the last speaker. All nodes valid
 - So yes, not all nodes participate on each SPoRT challenge. 
 - The networks are permissionless since there is no authority to determine which node can be in which network. The SPoRT challenges are forwarded and triggered by the referees (the nodes that are in the network of the speaker), but the speaker cannot determine which nodes has to be in that network.
 
-![](https://github.com/Smilo-platform/Wiki/raw/master/images/simpleNetworkDiagram.jpg)
+![](https://github.com/smilofoundation/Wiki/raw/master/images/simpleNetworkDiagram.jpg)
 
 _Simple drawing of the networks and nodes. In reality, each network has 20 nodes, and therefore far more networks connected. This lead to increasing the participating nodes and networks and decreases the possibility to become a speaker._
 
@@ -18,13 +18,13 @@ The response is broadcasted back, hashed and signed by the node that found the r
 The next N rounds (In this example 4), the networks where the speaker participated, cannot participate in SPoRT challenges. This is to prevent networks to cooperate in speaker decisions. The number 4 is currently an example. As the networks will grow, this number of 4 rounds will be increased by a logarithmic.
 We will update our wiki with the exact algorithm.
 
-![](https://github.com/Smilo-platform/Wiki/raw/master/images/simpleNetworkDiagram2.jpg)
+![](https://github.com/smilofoundation/Wiki/raw/master/images/simpleNetworkDiagram2.jpg)
 
 _This image must be read as a world map, top and bottom are connected, and left and right is connected._
 
 The used images are uncomplicated, in reality the network of networks have much more connections to different networks, allowing the speaker selection unable to manipulate. Preventing speakers to speak most of the time.
 
-![](https://github.com/Smilo-platform/Wiki/raw/master/images/networkOfNetworks.png)
+![](https://github.com/smilofoundation/Wiki/raw/master/images/networkOfNetworks.png)
 
 _How the network actually looks like with > 200 nodes. Networks are all criss-cross connected, preventing sibling networks._
 
