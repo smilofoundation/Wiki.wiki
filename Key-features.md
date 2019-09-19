@@ -13,7 +13,7 @@ By using a private side-chain, the state will not be saved on the main chain, al
 Thus, creating a secure environment for private smart contracts on side chains.
 
 ## Open, decentralised and infinitely scalable
-The Smilo network is based on masternodes accommodated by the Smilo Network Protocol. Every new masternode will automatically be accepted into the network to help protect the network. With the use of this protocol there will not be any limitations in regard to the number of masternodes.
+The Smilo network is based on masternodes accommodated by the Smilo Network Protocol. Every new masternode will automatically be accepted into the network to help protect the network. With the use of this protocol there will not be any limitations in regards to the number of masternodes.
 
 ## Fast confirmations
 The Smilo network uses the Smilo BFT+ algorithm combined with masternodes. Due to this advanced network topology, 99 percent of the transactions are likely to receive confirmation within one second. Smilo BFT+ consensus is final, thus, allowing for instant confirmations! 
