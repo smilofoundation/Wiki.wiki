@@ -12,6 +12,6 @@ Besides, this consensus mechanism also empowers the community with the autonomy 
 # Summary
 
 ## What is the Smilo Platform?
-Smilo is a unique full-featured hybrid Blockchain platform that will be able to facilitate hybrid transactions, hybrid smart contracts and hybrid decentralized applications — with ‘hybrid’ referring to both public and private. Smilo uses their unique Blockchain technology to facilitate an alternative protocol for decentralized applications, including GDPR compliant private transactions, infinite scaling and accurate cost predictions.
+Smilo is a unique full-featured hybrid Blockchain platform that will be able to facilitate hybrid transactions, hybrid smart contracts and hybrid decentralized applications — with ‘hybrid’ referring to both public and private. Smilo uses their unique Blockchain technology to facilitate an alternative protocol for decentralized applications, including GDPR compliant private transactions, reasonable scaling and accurate cost predictions.
 
 Keywords: Smilo, Blockchain, Private, Public, Decentralized, Private Smart Contracts, GDPR
