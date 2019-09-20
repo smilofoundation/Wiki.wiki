@@ -167,3 +167,26 @@ The bad chain only survives if they stay bad, and up and running. But the good c
 
 What if the bad chain survives by staying bad ? what will happen in this case ?
 Then there survives a bad chain. A bad chain can be a fork, maybe there is even a need for the bad chain. Clients will only connect and send transactions to a bad chain if they agree to ‘feed’ the bad chain. This means a software update to allow the bad block and proceed to sync the complete bad chain.
+
+
+# What did you make and why is this a game-changer? 
+
+Smilo is offering unique private smart contracts, called Vaults on its decentralized blockchain platform. These Smilo Vaults are essentially one node side chains of which the content is mutable but the anonymous transaction validation is stored on chain. This will allow individuals to fully control their personal data in their interactions with organizations, both public and private. The contents can be amended and even deleted, which makes this solution unique and a game-changer. 
+
+We have developed a example use case: An individual wants to interact with an organization and therefore is required to expose, hand over or share their personal data. 
+
+For this particular purpose, the biometrical data on any smartphone can, through the Smilo Vault, be safely and anonymously shared with the relevant stakeholders in an airport, for example. This data connected to the Vault’s address will only temporarily and upon consent, become available for validation/identification 12 hours before the flight to the cameras on the passenger’s track, stored in the memory. After verification, the memory will be wiped and the passenger has the possibility to also delete the contents of their Vault.
+
+So a handsfree, smooth, safe and GDPR compliant solution that will enhance the passenger experience, creating a more efficient passenger flow and a data streamline in which the passenger is in control while ensuring airport security. 
+
+## How does blockchain, AI or another tech used by you make a difference for privacy focused applications? Clearly explain why this result was not possible with any other technology or a simple database. 
+
+The core challenge to reach true privacy is to keep the user in control of its personal data and make the solution GDPR compliant in a decentralized environment. 
+Smilo Public Enterprise Blockchain can ensure that in the entire flow, the personal data, (eg: biometrics of a user), could be managed in such a way that it would: 
+* Remain anonymous to anyone but the passenger and the access points
+* Would not be handed over to a central database but kept in control of the passenger
+* Would be treated with the utmost security to block any type of breach or fraud
+* Would allow for proper identification and validation by Customs, KLM, Duty Free etc.
+* The data would be mutable to comply with GDPR regulations
+
+All of this would in essence not be possible with any centralized database solution. Not even with any regular decentralized solution as this would imply public access and immutablilty of data. Smilo has invented a way in which it is able to offer a combination of decentralized and permissioned data management through its private smart contracts – Smilo Vaults.
