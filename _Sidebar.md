@@ -12,6 +12,7 @@
 - [Smilo](https://github.com/smilofoundation/Wiki/wiki/Smilo)
    - [Token creation](https://github.com/smilofoundation/Wiki/wiki/Smilo#smilo-token-creation)
    - [Token metrics](https://github.com/smilofoundation/Wiki/wiki/Smilo-tokenmetrics)
+   - [Smilo Golden Triangle](https://github.com/smilofoundation/Wiki/wiki/Smilo-Golden-Triangle)
 - [SmiloPay](https://github.com/smilofoundation/Wiki/wiki/SmiloPay)
 - [SmiloPay properties](https://github.com/smilofoundation/Wiki/wiki/SmiloPay-Properties)
    - [Calculate SmiloPay balance](https://github.com/smilofoundation/Wiki/wiki/SmiloPay-Properties#calculate-smilopay)
