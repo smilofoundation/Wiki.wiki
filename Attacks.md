@@ -31,3 +31,29 @@ A long-range attack is when the attacker goes back to an old block, generates a 
 Long-range attacks cannot be used to attack our protocol. Due to the ∆-second interval
 between consecutive blocks, it is impossible to produce a longer chain. 
 Our consensus chooses the trunk based on voting, therefore the attacker needs to own 66% of the masternodes. The attack would then become a 66% attack which has been described above.
+
+## Short Range attacks
+TODO
+
+
+## Bribe attack
+Since we use a fluctuable mining fee (pay more to push your tx) in transactions together with the costs of SmiloPay, and a speaker who sends a bad block receives a penalty, the costs are higher then the profits. 
+
+
+## Replay Attack
+TODO
+
+## Flood attack
+A flood attack is the process of sending thousands of transactions to "flood" the mempool, filling new blocks to the maximum size of 1MB, and subsequently delaying other transactions. It is easy to send transactions to yourself repeatedly, but it is made expensive with transaction fees. An attacker will eventually run out of SmiloPay. Even if an attacker wants to waste SmiloPay, transactions are further prioritized by the time since the coins were last spent, so attacks spending the same coins repeatedly are less effective.
+
+Large or distributed flood attacks can fill blocks for days on end, possibly campaigning for raising the block size limit.
+
+## Precomputing attack
+TODO
+
+## Coin Age Accumulation
+TODO
+
+## Selfish Mining
+TODO
+
