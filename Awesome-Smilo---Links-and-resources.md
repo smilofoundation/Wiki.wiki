@@ -43,7 +43,41 @@ Here are some relevant links and resources for more indepth information on what 
 
 
 # Videos
-[Youtube - CES Recap](https://www.youtube.com/watch?v=z6i2L5PeAb0)
+* [YES!Delft Pitch Day - Smilo - Amateur recording Of Thomas Modeneis Pitch for Didux Proposition](https://www.youtube.com/watch?v=16TNFVGGFEo)
+* [Smilo Team goes to CES - Amazing Grafana Dashboard Pitch (3k TPS) - Las Vegas - USA](https://www.youtube.com/watch?v=CQNJFRq2CLE)
+* [Youtube - CES Recap](https://www.youtube.com/watch?v=z6i2L5PeAb0)
+* [Odyssey - Smilo & GDPR Biometrics DEMO](https://www.youtube.com/watch?v=AnjsFkdNaOE)
+* [Smilo Quake](https://www.youtube.com/watch?v=jM4m8j90398)
+* [KLM Private Smart Contracts dAPP Demo 2](https://www.youtube.com/watch?v=EgArS393G7U)
+* [Elkan Roelen @ CES 2019 | SMILO PLATFORM](https://www.youtube.com/watch?v=BNf8oMCa1zg)
+* [Smilo pitch @ BNR Nieuwsradio](https://www.youtube.com/watch?v=VooMr_3L2Sk)
+* [Smilo intro video](https://www.youtube.com/watch?v=reEES1OhE_Y)
+* [Pitch Presentation Smilo @ DFF Riga 30-11-2018](https://www.youtube.com/watch?v=_Jmt0Kjyl0A)
+* [Smilo Network Performance Test Demo](https://www.youtube.com/watch?v=-vNawAjdNAw)
+
+
+## Community videos
+[Smilo - high level of user data protection](https://www.youtube.com/watch?v=JY6OLnL0Yt8)
+
+
+* [REVIEW OF SMILO](https://www.youtube.com/watch?v=f98wiTXTxUk)
+* [SMILO, BLOCKCHAIN PLATFORM with a conscience](https://www.youtube.com/watch?v=swGPQgeepdY)
+* [Smilo - HYBRID BLOCKCHAIN PLATFORM with a conscience](https://www.youtube.com/watch?v=kXNp9rgH9rw)
+* [SMILO, BLOCKCHAIN PLATFORM with a conscience](https://www.youtube.com/watch?v=CMosCHAY4CU)
+* [ICO Review Smilo Platform - New hybrid blockchain](https://www.youtube.com/watch?v=Y-nIt-CIBas)
+* [Smilo A Unique Full-Featured Hybrid Blockchain Platform](https://www.youtube.com/watch?v=qTkBZRn-2dU)
+* [SMILO Is The Hybrid Blockchain Platform That Warrants Transparency](https://www.youtube.com/watch?v=PTKDarwlQCM)
+* [SMILO - HYBRID BLOCKCHAIN PLATFORM with a conscience](https://www.youtube.com/watch?v=vxFwGHwvGhg)
+* [REVIEW SMILO PLATFORM](https://www.youtube.com/watch?v=OdpjH0tGfzg)
+* [SMILO is the hybrid blockchain platform](https://www.youtube.com/watch?v=h8YxYodWyMY)
+* [Overview of Smilo's block explorer!](https://www.youtube.com/watch?v=fNeNtGBlL1Q)
+* [Обзор нового ICO SMILO PLATFORM (SMILO)](https://www.youtube.com/watch?v=gXOfzovQWFM)
+* [Обзор ICO SMILO PLATFORM (SMILO)](https://www.youtube.com/watch?v=NFLso6QRiiw)
+* [SMILO PLATFORM (SMILO) | ОБЗОР ICO ПРОЕКТА](https://www.youtube.com/watch?v=pETrRKTN2aI)
+* [SMILO PLATFORM - THE HYBRID BLOCKCHAIN PLATFORM WITH A CONSCIENCE](https://www.youtube.com/watch?v=EYWR-k7H_RA)
+* [SMILO: THE HYBRID BLOCKCHAINS PLATFORM](https://www.youtube.com/watch?v=7GocPCsZmTI)
+* [What is the Smilo Platform?](https://www.youtube.com/watch?v=3TB7Ie1zheI)
+* [Smilo ICO Review || A Revolutionary Hybrid Blockchains Platform ||](https://www.youtube.com/watch?v=SMeWFTTX4l0)
 
 # YES!Delft
 * [Yes!Delft Pitch Day](https://www.aanmelder.nl/pitchday25july/wiki/444297/our-team)
