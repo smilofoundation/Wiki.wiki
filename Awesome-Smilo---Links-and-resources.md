@@ -3,16 +3,20 @@ Here are some relevant links and resources for more indepth information on what 
 # Blockchain resources
 * [Project documentation](https://github.com/smilofoundation/Wiki/wiki/Introduction)
 * [Blockchain documentation](https://github.com/smilofoundation/go-smilo/wiki)
-* [Blockchain Explorer](https://explorer.smilo.network/home)
-* [Smilo Metamask for Firefox](https://github.com/smilofoundation/go-smilo/wiki)
-* [Smilo Metamask for Chrome](https://chrome.google.com/webstore/detail/smilo-browser-extension/hgnaefdmaajndddofoenholkagedjjkg)
 * [Smilo Online Wallet](https://smilowallet.io/)
-* [SmiloPay Online Calculator](https://smilopay.io/)
+* [Blockchain Explorer](https://explorer.smilo.network/home)
+* [SmiloPay - Costs Online Calculator](https://smilopay.io/)
 * [Testnet links (Block explorer, Faucet, Wallet, Remix)](https://testnet.smilo.network/)
 * [Protocols for private transactions on the Smilo blockchain using zk-snarks](https://github.com/smilofoundation/smilodon-nightfall)
 * [PostgreSQL for Smilo dApps](https://github.com/smilofoundation/vulcanizedb)
 * [A Smilo key pair generator & transaction signer/sender using Intel SGX](https://github.com/smilofoundation/smilo-keys-sgx)
+
+
+# Wallets
 * [Smilo Secure Wallet available at Google Play](https://play.google.com/store/apps/details?id=io.smilowallet.smilosecurewallet)
+* [Smilo Metamask - Firefox Store](https://github.com/smilofoundation/go-smilo/wiki)
+* [Smilo Metamask - Play Store](https://chrome.google.com/webstore/detail/smilo-browser-extension/hgnaefdmaajndddofoenholkagedjjkg)
+
 
 # Use case production implementation: 
 * [20 Face Identity App on Smilo Protocol - App store](https://apps.apple.com/ug/app/20face-identity-app/id1465881031)
@@ -21,3 +25,25 @@ Here are some relevant links and resources for more indepth information on what 
 
 # News and interviews:
 * [CTO Interview](https://medium.com/altcoin-magazine/interview-with-smilo-platform-cto-thomas-modeneis-d4d7269f3985)
+
+## CES RELATED NEWS 
+* [bradutch](https://www.bradutch.com/2018/12/28/netherlands-to-showcase-50-innovative-technology-startups-in-the-holland-pavilion-at-ces-2019/)
+* [rtvoost](https://www.rtvoost.nl/nieuws/304972/Zeven-Overijsselse-startups-naar-Las-Vegas-voor-grootste-technologiebeurs-ter-wereld#)
+* [ictmagazine](https://www.ictmagazine.nl/bedrijfsnieuws/prins-constantijn-met-50-startups-naar-ces-2019/)
+* [urbanmobilitysystems](https://urbanmobilitysystems.nl/ums-one-of-the-50-startups-who-will-go-to-las-vegas/)
+* [facialrecognition](https://www.facialrecognition.tech/press-release-january-9-2019/)
+* [healthvalley](https://www.healthvalley.nl/actueel/netwerk/prins-constantijn-met-50-startups-naar-ces-2019)
+* [CES smilo update](https://medium.com/smilo-platform/smilo-update-ces2019-the-recap-103041b8b7de)
+* [businessinsider](https://markets.businessinsider.com/news/stocks/kingdom-of-the-netherlands-to-showcase-50-innovative-dutch-technology-startups-in-the-holland-pavilion-at-ces-2019-1027831271)
+* [linkmagazine](https://www.linkmagazine.nl/zeven-twentse-tech-startups-op-ces-las-vegas-2019/)
+* [emerce](https://www.emerce.nl/nieuws/prins-constantijn-50-startups-ces-2019)
+* [sprout](https://www.sprout.nl/artikel/startups/deze-50-startups-gaan-met-constantijn-naar-las-vegas)
+* [huisaanhuisenschede](https://www.huisaanhuisenschede.nl/nieuws/algemeen/604984/zeven-twentse-startups-niet-naar-las-vegas-om-te-gokken-)
+* [computable](https://www.computable.nl/artikel/nieuws/computable-next/6541195/250449/prins-constantijn-met-50-startups-naar-ces-2019.html)
+
+
+# Videos
+https://www.youtube.com/watch?v=z6i2L5PeAb0
+
+
+businessinsider ,  linkmagazine , emerce  , sprout , huisaanhuisenschede ,  computable , instantmagazine , reportersonline , ictmagazine , rtvoost ,ictmagazine , urbanmobilitysystems , facialrecognition.tech , infosecuritymagazine , cloudworks , healthvalley and our youtube video and article recap 
