@@ -46,16 +46,16 @@ Here are some relevant links and resources for more indepth information on what 
 [Youtube - CES Recap](https://www.youtube.com/watch?v=z6i2L5PeAb0)
 
 # YES!Delft
-[Yes!Delft Pitch Day](https://www.aanmelder.nl/pitchday25july/wiki/444297/our-team)
+* [Yes!Delft Pitch Day](https://www.aanmelder.nl/pitchday25july/wiki/444297/our-team)
 
 # Market Cap - Exchanges History - XSM Token
-[coinpaprika](https://coinpaprika.com/coin/xsm-smilo/)
-[cryptoprices123](https://cryptoprices123.com/cryptos/xsm-smilo/)
-[coinranking](https://coinranking.com/coin/WPwFxFUNbzBy+smilo-xsm)
-[cryptocurrencyliveprices](https://cryptocurrencyliveprices.com/coin.php?id=Smilo)
-[cryptocurrencyliveprices](https://blockspot.io/coin/smilo/)
-[cryptocurrencyliveprices](https://www.moonstats.com/xsm-smilo)
+* [coinpaprika](https://coinpaprika.com/coin/xsm-smilo/)
+* [cryptoprices123](https://cryptoprices123.com/cryptos/xsm-smilo/)
+* [coinranking](https://coinranking.com/coin/WPwFxFUNbzBy+smilo-xsm)
+* [cryptocurrencyliveprices](https://cryptocurrencyliveprices.com/coin.php?id=Smilo)
+* [cryptocurrencyliveprices](https://blockspot.io/coin/smilo/)
+* [cryptocurrencyliveprices](https://www.moonstats.com/xsm-smilo)
 
 
 ## AMA SESSIONS
-[dutchcryptochat](https://www.dutchcryptochat.com/smilo-ama/)
+* [dutchcryptochat](https://www.dutchcryptochat.com/smilo-ama/)
