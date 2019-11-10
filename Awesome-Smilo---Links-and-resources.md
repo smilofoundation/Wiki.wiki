@@ -59,3 +59,12 @@ Here are some relevant links and resources for more indepth information on what 
 
 ## AMA SESSIONS
 * [dutchcryptochat](https://www.dutchcryptochat.com/smilo-ama/)
+
+
+# Active social media groups and communities
+[Telegram](https://t.me/SmiloPlatform)
+[Reddit](https://www.reddit.com/r/smiloplatform/)
+[Twitter](https://twitter.com/SmiloPlatform)
+[Facebook](https://www.facebook.com/SmiloPlatform/)
+[LinkedIn](https://www.linkedin.com/company/smilo-platform-bv/)
+[Medium](https://medium.com/smilo-platform)
