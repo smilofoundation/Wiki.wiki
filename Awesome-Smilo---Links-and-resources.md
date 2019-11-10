@@ -54,7 +54,7 @@ Here are some relevant links and resources for more indepth information on what 
 * [Smilo intro video](https://www.youtube.com/watch?v=reEES1OhE_Y)
 * [Pitch Presentation Smilo @ DFF Riga 30-11-2018](https://www.youtube.com/watch?v=_Jmt0Kjyl0A)
 * [Smilo Network Performance Test Demo](https://www.youtube.com/watch?v=-vNawAjdNAw)
-* [Smilo Secure Wallet Android Demo](https://www.youtube.com/watch?v=xuiF4020HTI)
+* [Smilo Secure Wallet Android Demo](https://www.youtube.com/watch?v=COOvLMjCw3Y)
 
 ## Community videos
 * [Smilo - high level of user data protection](https://www.youtube.com/watch?v=JY6OLnL0Yt8)
