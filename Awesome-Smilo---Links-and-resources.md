@@ -43,7 +43,7 @@ Here are some relevant links and resources for more indepth information on what 
 
 
 # Videos
-https://www.youtube.com/watch?v=z6i2L5PeAb0
+[Youtube - CES Recap](https://www.youtube.com/watch?v=z6i2L5PeAb0)
 
-
-businessinsider ,  linkmagazine , emerce  , sprout , huisaanhuisenschede ,  computable , instantmagazine , reportersonline , ictmagazine , rtvoost ,ictmagazine , urbanmobilitysystems , facialrecognition.tech , infosecuritymagazine , cloudworks , healthvalley and our youtube video and article recap 
+# YES!Delft
+[Yes!Delft Pitch Day](https://www.aanmelder.nl/pitchday25july/wiki/444297/our-team)
