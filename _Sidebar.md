@@ -55,6 +55,7 @@
 - [Ethereum](https://github.com/smilofoundation/Wiki/wiki/Ethereum)
 - [Acknowledgements](https://github.com/smilofoundation/Wiki/wiki/Acknowledgements)
 - [References](https://github.com/smilofoundation/Wiki/wiki/References)
+- [Awesome Smilo Links and resources](https://github.com/smilofoundation/Wiki/wiki/Awesome-Smilo---Links-and-resources)
 - [FAQ](https://github.com/smilofoundation/Wiki/wiki/faq)
 - [About us](https://github.com/smilofoundation/Wiki/wiki/About-Us)
 - [Appendix A](https://github.com/smilofoundation/Wiki/wiki/Appendix-A-Balance-SmiloPay-Comparison-table)
