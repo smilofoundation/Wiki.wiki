@@ -6,6 +6,8 @@ Here are some relevant links and resources for more indepth information on what 
 * [Smilo Online Wallet](https://smilowallet.io/)
 * [Blockchain Explorer](https://explorer.smilo.network/home)
 * [SmiloPay - Costs Online Calculator](https://smilopay.io/)
+* [Remix](https://remix.smilo.network/)
+* [Faucet](https://faucet.smilo.foundation/)
 * [Testnet links (Block explorer, Faucet, Wallet, Remix)](https://testnet.smilo.network/)
 * [Protocols for private transactions on the Smilo blockchain using zk-snarks](https://github.com/smilofoundation/smilodon-nightfall)
 * [PostgreSQL for Smilo dApps](https://github.com/smilofoundation/vulcanizedb)
@@ -22,6 +24,9 @@ Here are some relevant links and resources for more indepth information on what 
 * [20 Face Identity App on Smilo Protocol - App store](https://apps.apple.com/ug/app/20face-identity-app/id1465881031)
 * [20 Face Identity App on Smilo Protocol - Play Store](https://play.google.com/store/apps/details?id=com.twentyface.identityapp&hl=en)
 
+# DEMO
+[Private Smart Contract Conference dApp - IONIC APP](https://psc-mobile.smilo.foundation/)
+[Private Smart Contract Conference dApp - REACT APP](https://psc.smilo.foundation/)
 
 # News and interviews:
 * [CTO Interview](https://medium.com/altcoin-magazine/interview-with-smilo-platform-cto-thomas-modeneis-d4d7269f3985)
