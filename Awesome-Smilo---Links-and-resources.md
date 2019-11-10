@@ -62,9 +62,9 @@ Here are some relevant links and resources for more indepth information on what 
 
 
 # Active social media groups and communities
-[Telegram](https://t.me/SmiloPlatform)
-[Reddit](https://www.reddit.com/r/smiloplatform/)
-[Twitter](https://twitter.com/SmiloPlatform)
-[Facebook](https://www.facebook.com/SmiloPlatform/)
-[LinkedIn](https://www.linkedin.com/company/smilo-foundation-stichting)
-[Medium](https://medium.com/smilo-platform)
+* [Telegram](https://t.me/SmiloPlatform)
+* [Reddit](https://www.reddit.com/r/smiloplatform/)
+* [Twitter](https://twitter.com/SmiloPlatform)
+* [Facebook](https://www.facebook.com/SmiloPlatform/)
+* [LinkedIn](https://www.linkedin.com/company/smilo-foundation-stichting)
+* [Medium](https://medium.com/smilo-platform)
