@@ -57,9 +57,7 @@ Here are some relevant links and resources for more indepth information on what 
 
 
 ## Community videos
-[Smilo - high level of user data protection](https://www.youtube.com/watch?v=JY6OLnL0Yt8)
-
-
+* [Smilo - high level of user data protection](https://www.youtube.com/watch?v=JY6OLnL0Yt8)
 * [REVIEW OF SMILO](https://www.youtube.com/watch?v=f98wiTXTxUk)
 * [SMILO, BLOCKCHAIN PLATFORM with a conscience](https://www.youtube.com/watch?v=swGPQgeepdY)
 * [Smilo - HYBRID BLOCKCHAIN PLATFORM with a conscience](https://www.youtube.com/watch?v=kXNp9rgH9rw)
