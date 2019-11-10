@@ -1,5 +1,9 @@
 Here are some relevant links and resources for more indepth information on what we have built:
 
+# Websites
+[Smilo Foundation Website](https://smilo.foundation/)
+[Smilo Old Website](https://smilo.io)
+
 # Blockchain resources
 * [Project documentation](https://github.com/smilofoundation/Wiki/wiki/Introduction)
 * [Blockchain documentation](https://github.com/smilofoundation/go-smilo/wiki)
