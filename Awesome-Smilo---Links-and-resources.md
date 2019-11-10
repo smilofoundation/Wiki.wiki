@@ -43,7 +43,7 @@ Here are some relevant links and resources for more indepth information on what 
 
 
 # Videos
-* [YES!Delft Pitch Day - Smilo - Amateur recording Of Thomas Modeneis Pitch for Didux Proposition](https://www.youtube.com/watch?v=16TNFVGGFEo)
+* [SMILO CTO pitching at YES!Delft Pitch Day](https://www.youtube.com/watch?v=QjdiTDOH-Xo)
 * [Smilo Team goes to CES - Amazing Grafana Dashboard Pitch (3k TPS) - Las Vegas - USA](https://www.youtube.com/watch?v=CQNJFRq2CLE)
 * [Youtube - CES Recap](https://www.youtube.com/watch?v=z6i2L5PeAb0)
 * [Odyssey - Smilo & GDPR Biometrics DEMO](https://www.youtube.com/watch?v=AnjsFkdNaOE)
@@ -54,7 +54,7 @@ Here are some relevant links and resources for more indepth information on what 
 * [Smilo intro video](https://www.youtube.com/watch?v=reEES1OhE_Y)
 * [Pitch Presentation Smilo @ DFF Riga 30-11-2018](https://www.youtube.com/watch?v=_Jmt0Kjyl0A)
 * [Smilo Network Performance Test Demo](https://www.youtube.com/watch?v=-vNawAjdNAw)
-
+* [Smilo Secure Wallet Android Demo](https://www.youtube.com/watch?v=xuiF4020HTI)
 
 ## Community videos
 * [Smilo - high level of user data protection](https://www.youtube.com/watch?v=JY6OLnL0Yt8)
