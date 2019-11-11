@@ -95,8 +95,8 @@ Here are some relevant links and resources for more indepth information on what 
 * [cryptoprices123](https://cryptoprices123.com/cryptos/xsm-smilo/)
 * [coinranking](https://coinranking.com/coin/WPwFxFUNbzBy+smilo-xsm)
 * [cryptocurrencyliveprices](https://cryptocurrencyliveprices.com/coin.php?id=Smilo)
-* [cryptocurrencyliveprices](https://blockspot.io/coin/smilo/)
-* [cryptocurrencyliveprices](https://www.moonstats.com/xsm-smilo)
+* [blockspot](https://blockspot.io/coin/smilo/)
+* [moonstats](https://www.moonstats.com/xsm-smilo)
 
 
 ## AMA SESSIONS
