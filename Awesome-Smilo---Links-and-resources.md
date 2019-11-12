@@ -53,6 +53,7 @@ Here are some relevant links and resources for more indepth information on what 
 
 
 # Videos
+* [Smilo Blockchain Platform CTO 5 mins Pitch at TNW HardFork Summit](https://www.youtube.com/watch?v=YnedRiEiR-0)
 * [SMILO CTO pitching at YES!Delft Pitch Day](https://www.youtube.com/watch?v=QjdiTDOH-Xo)
 * [Smilo Team goes to CES - Amazing Grafana Dashboard Pitch (3k TPS) - Las Vegas - USA](https://www.youtube.com/watch?v=CQNJFRq2CLE)
 * [Youtube - CES Recap](https://www.youtube.com/watch?v=z6i2L5PeAb0)
