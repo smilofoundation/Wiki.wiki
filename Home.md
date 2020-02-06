@@ -9,7 +9,7 @@ Welcome to the Smilo Platform wiki!
 
 # Contribution guidelines
 ## Introduction
-This is the community maintained wiki covering all sorts of information on the latest-generation peer-to-peer technology platform built by the Smilo Foundation and their community.
+This is the community maintained wiki covering all sorts of information on the latest-generation peer-to-peer technology platform built by the Smilo Team and community.
 
 For an introduction to GitHub wikis, see [here](https://help.github.com/articles/about-github-wikis/).
 
