@@ -17,3 +17,5 @@ Ref: [link]( http://nacl.cr.yp.to/box.html)
 TweetNACL was audited and the source code was found to be bug-free. 
 
 Ref: [link](https://tweetnacl.js.org/audits/cure53.pdf) 
+
+Reference implementation: [Smilo-blackbox](https://github.com/smilofoundation/Smilo-blackbox)
