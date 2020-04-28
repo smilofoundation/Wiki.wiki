@@ -6,7 +6,7 @@ To address these shortcomings, what is needed is an open-source, hybrid, Blockch
 
 Smilo network, currently uses the Smilo BFT+ consensus protocol. This consensus algorithm ensures secure, scalable, quick, and sustainable transactions. Additionally, all the transactions will be free of charge enabling corporations to deploy engaging decentralized applications.
 
-Besides, this consensus mechanism also empowers the community with the autonomy to run their own full-nodes. Smilo can achieve complete decentralization with enough independent full-nodes, and through this network of networks the transaction processing capabilities of the platform will be over 3000 transactions per second, increasing with every additional full-nodes.
+Besides, this consensus mechanism also empowers the community with the autonomy to run their own full-nodes. Smilo can achieve complete decentralization with enough independent full-nodes, and through this network of networks the transaction processing capabilities of the platform will be over 10.000 transactions per second.
 
 
 # Summary
